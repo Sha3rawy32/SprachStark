@@ -1,0 +1,770 @@
+{
+  "date": "2026-12-25",
+  "accounts": {
+    "amazon": {
+      "label": "Amazon.de — Kundenservice",
+      "questions": [
+        {
+          "tag": "الترحيب والتعارف",
+          "nl": "Guten Tag {NAME}, willkommen bei Amazon! Könnten Sie sich bitte kurz vorstellen?",
+          "eg": "أهلاً {NAME}، مرحباً بيك في أمازون! ممكن تعرّفنا بنفسك بسرعة؟",
+          "model": "Mein Name ist {NAME}. Ich habe Erfahrung im Kundenservice und helfe Kunden gerne ruhig und strukturiert auf Deutsch.",
+          "keywords": [
+            "erfahrung",
+            "kundenservice",
+            "deutsch",
+            "helfen",
+            "ruhig"
+          ]
+        },
+        {
+          "tag": "دافع التقديم",
+          "nl": "Warum möchten Sie genau bei Amazon im Kundenservice arbeiten?",
+          "eg": "ليه عايز تشتغل تحديداً في خدمة عملاء أمازون؟",
+          "model": "Ich schätze die hohe Kundenorientierung von Amazon und arbeite gerne in einem internationalen Team.",
+          "keywords": [
+            "amazon",
+            "team",
+            "kundenorientierung",
+            "international",
+            "lösen"
+          ]
+        },
+        {
+          "tag": "معادلة التهدئة",
+          "nl": "Ein Kunde ist wütend, weil sein Paket laut Tracking zugestellt ist, aber fehlt. Wie reagieren Sie?",
+          "eg": "عميل غاضب إن الطرد مكتوب اتسلّم بس مش موجود. هتتصرف إزاي؟",
+          "model": "Ich erkenne die Frustration an, entschuldige mich, verifiziere die Bestellnummer und starte eine Untersuchung mit klarem Zeitrahmen.",
+          "keywords": [
+            "frustration",
+            "entschuldige",
+            "verifizierung",
+            "bestellnummer",
+            "zeitrahmen",
+            "ruhig"
+          ]
+        },
+        {
+          "tag": "أمن الحسابات",
+          "nl": "Was sagen Sie, wenn ein Kunde Ihnen sein Passwort nennen will?",
+          "eg": "تقول إيه لو عميل عرض يديلك الباسورد؟",
+          "model": "Ich sage sofort, dass ich niemals nach Passwörtern frage, und empfehle eine Änderung sowie Zwei-Faktor-Authentifizierung.",
+          "keywords": [
+            "niemals",
+            "passwort",
+            "sicherheit",
+            "ändern",
+            "authentifizierung"
+          ]
+        },
+        {
+          "tag": "إجابة غير معروفة",
+          "nl": "Was tun Sie, wenn Sie die Antwort auf eine Kundenfrage nicht wissen?",
+          "eg": "تعمل إيه لو معرفتش إجابة سؤال عميل؟",
+          "model": "Ich sage ehrlich, dass ich es kurz nachprüfe, schaue im System oder frage einen Kollegen.",
+          "keywords": [
+            "ehrlich",
+            "prüfen",
+            "system",
+            "kollegen",
+            "niemals"
+          ]
+        },
+        {
+          "tag": "المرونة والختام",
+          "nl": "Sind Sie flexibel für Abend- und Wochenendschichten? Haben Sie noch Fragen an uns?",
+          "eg": "عندك مرونة في شيفتات بالليل والويك إند؟ وعندك أسئلة لينا؟",
+          "model": "Ja, ich bin flexibel. Mich interessiert noch, wie die Einarbeitung für neue Mitarbeiter abläuft.",
+          "keywords": [
+            "ja",
+            "flexibel",
+            "schichten",
+            "einarbeitung",
+            "fragen"
+          ]
+        }
+      ]
+    },
+    "telekom": {
+      "label": "Telekom — Tech & Störung",
+      "questions": [
+        {
+          "tag": "الترحيب والتعارف",
+          "nl": "Hallo {NAME}, willkommen bei der Telekom! Erzählen Sie kurz von Ihrer Erfahrung.",
+          "eg": "أهلاً {NAME}، مرحباً بيك في تيليكوم! احكيلي بسرعة عن خبرتك.",
+          "model": "Ich bin {NAME}, geduldig bei technischen Fragen und gewohnt, Kunden Schritt für Schritt zu helfen.",
+          "keywords": [
+            "geduldig",
+            "technisch",
+            "schritt",
+            "kunden",
+            "erfahrung"
+          ]
+        },
+        {
+          "tag": "انقطاع النت",
+          "nl": "Ein Kunde verliert vor einem Meeting sein WLAN. Wie beruhigen Sie ihn?",
+          "eg": "عميل النت فصل عنده قبل ميتنج. بتهدّيه إزاي؟",
+          "model": "Ich zeige Verständnis, prüfe die Leitung und biete sofort mobiles Datenvolumen als Notlösung an.",
+          "keywords": [
+            "verständnis",
+            "leitung",
+            "datenvolumen",
+            "hotspot",
+            "lösung"
+          ]
+        },
+        {
+          "tag": "كود PUK",
+          "nl": "Die SIM-Karte ist nach drei falschen PINs gesperrt. Was erklären Sie?",
+          "eg": "الشريحة اتقفلت بعد 3 محاولات PIN غلط. بتشرح إيه؟",
+          "model": "Ich verifiziere die Daten, gebe die PUK und warne vor der endgültigen Sperre nach zehn Fehlversuchen.",
+          "keywords": [
+            "verifizierung",
+            "puk",
+            "zehn",
+            "gesperrt",
+            "warnen"
+          ]
+        },
+        {
+          "tag": "خصوصية البيانات",
+          "nl": "Warum lesen Sie bei der Verifizierung nur die letzten vier Ziffern vor?",
+          "eg": "ليه بتقرا آخر 4 أرقام بس في التحقق؟",
+          "model": "Um die Privatsphäre und den Datenschutz gemäß DSGVO zu schützen.",
+          "keywords": [
+            "dsgvo",
+            "datenschutz",
+            "privatsphäre",
+            "verifizierung"
+          ]
+        },
+        {
+          "tag": "تصعيد",
+          "nl": "Ein Kunde fordert zum dritten Mal den Teamleiter. Wie gehen Sie vor?",
+          "eg": "عميل بيطالب بالمدير لتالت مرة. هتتصرف إزاي؟",
+          "model": "Ich mache einen Warm Transfer und fasse alle Notizen für den Teamleiter zusammen.",
+          "keywords": [
+            "warm transfer",
+            "notizen",
+            "teamleiter",
+            "entschuldigen"
+          ]
+        },
+        {
+          "tag": "الختام",
+          "nl": "Wie gehen Sie mit Stress und Kennzahlen (KPIs) um?",
+          "eg": "بتتعامل إزاي مع الضغط والـ KPIs؟",
+          "model": "Ich bleibe strukturiert und halte Qualität und Gesprächsdauer im Gleichgewicht.",
+          "keywords": [
+            "strukturiert",
+            "qualität",
+            "zeit",
+            "ruhig"
+          ]
+        }
+      ]
+    },
+    "dhl": {
+      "label": "DHL Paket — Logistik",
+      "questions": [
+        {
+          "tag": "الترحيب والتعارف",
+          "nl": "Guten Tag {NAME}, willkommen bei DHL! Stellen Sie sich bitte kurz vor.",
+          "eg": "أهلاً {NAME}، مرحباً في DHL! ممكن تعرّفنا بنفسك؟",
+          "model": "Ich bin {NAME} und arbeite gerne lösungsorientiert in einem schnellen Kundenservice-Umfeld.",
+          "keywords": [
+            "lösungsorientiert",
+            "kundenservice",
+            "schnell",
+            "erfahrung"
+          ]
+        },
+        {
+          "tag": "فقد طرد",
+          "nl": "Wie starten Sie eine Nachforschung für ein verschwundenes Paket?",
+          "eg": "بتبدأ تحقيق فقد طرد إزاي؟",
+          "model": "Ich prüfe Sendungsnummer und Vermerk, eröffne die Nachforschung und nenne drei Werktage als Zeitrahmen.",
+          "keywords": [
+            "sendungsnummer",
+            "nachforschung",
+            "werktage",
+            "vermerk"
+          ]
+        },
+        {
+          "tag": "شحنة تالفة",
+          "nl": "Ein Paket kam beschädigt an. Welche Schritte erklären Sie?",
+          "eg": "طرد وصل متكسر. بتشرح إيه؟",
+          "model": "Ich entschuldige mich, bitte um Fotos und leite die Reklamation an den Absender oder unsere Fachabteilung weiter.",
+          "keywords": [
+            "entschuldige",
+            "fotos",
+            "reklamation",
+            "schaden"
+          ]
+        },
+        {
+          "tag": "إقرار الفقد",
+          "nl": "Wofür braucht der Online-Shop eine Verlustbescheinigung?",
+          "eg": "ليه المتجر بيحتاج إقرار الفقد؟",
+          "model": "Damit der Shop Ersatz liefern oder den Kaufpreis erstatten kann.",
+          "keywords": [
+            "verlustbescheinigung",
+            "ersatz",
+            "erstatten",
+            "shop"
+          ]
+        },
+        {
+          "tag": "الضغط الموسمي",
+          "nl": "An Weihnachten steigt das Anrufaufkommen stark. Wie bleiben Sie konzentriert?",
+          "eg": "وقت الكريسماس المكالمات بتزيد أوي. إزاي بتفضل مركز؟",
+          "model": "Ich arbeite ruhig Ticket für Ticket ab und mache kurze Pausen zur Erholung.",
+          "keywords": [
+            "ruhig",
+            "ticket",
+            "konzentriert",
+            "qualität"
+          ]
+        },
+        {
+          "tag": "الختام",
+          "nl": "Haben Sie noch Fragen zum Team oder Training?",
+          "eg": "عندك أسئلة عن الفريق أو التدريب؟",
+          "model": "Ja, wie lange dauert die Einarbeitung für neue Agents?",
+          "keywords": [
+            "einarbeitung",
+            "training",
+            "team"
+          ]
+        }
+      ]
+    },
+    "zalando": {
+      "label": "Zalando — E-Commerce",
+      "questions": [
+        {
+          "tag": "الترحيب والتعارف",
+          "nl": "Hi {NAME}, willkommen bei Zalando! Was begeistert Sie am Kundenservice?",
+          "eg": "أهلاً {NAME}، مرحباً في زالاندو! إيه اللي بيعجبك في خدمة العملاء؟",
+          "model": "Mir gefällt es, Kunden schnell, freundlich und unkompliziert zu einer guten Lösung zu verhelfen.",
+          "keywords": [
+            "freundlich",
+            "schnell",
+            "lösung",
+            "kunden"
+          ]
+        },
+        {
+          "tag": "استرجاع متأخر",
+          "nl": "Ein Kunde wartet seit 15 Tagen auf seine Rückerstattung. Was machen Sie?",
+          "eg": "عميل مستني استرداد فلوسه بقاله 15 يوم. هتعمل إيه؟",
+          "model": "Ich entschuldige mich, prüfe den Retoureneingang und die Zahlungsart und gebe ein klares Datum für die Gutschrift.",
+          "keywords": [
+            "entschuldige",
+            "retoure",
+            "erstattung",
+            "datum",
+            "prüfen"
+          ]
+        },
+        {
+          "tag": "منتج غلط",
+          "nl": "Der Kunde bekam Größe S statt L. Wie lösen Sie das?",
+          "eg": "العميل وصله مقاس S بدل L. بتحلها إزاي؟",
+          "model": "Ich entschuldige mich, sende ein kostenloses Rücksendeetikett und bestelle die richtige Größe sofort nach.",
+          "keywords": [
+            "größe",
+            "rücksendeetikett",
+            "kostenlos",
+            "ersatz"
+          ]
+        },
+        {
+          "tag": "نبرة الحديث",
+          "nl": "Wie passen Sie Ihren Ton zwischen 'Sie' und 'Du' an?",
+          "eg": "بتظبط نبرتك إزاي بين Sie وDu؟",
+          "model": "Ich halte mich an die Unternehmensrichtlinie und bleibe immer respektvoll und klar.",
+          "keywords": [
+            "respektvoll",
+            "klar",
+            "richtlinie",
+            "ton"
+          ]
+        },
+        {
+          "tag": "التعامل مع الغضب",
+          "nl": "Nennen Sie ein Beispiel für erfolgreiche De-Eskalation.",
+          "eg": "ادي مثال لموقف هدّيت فيه عميل غاضب.",
+          "model": "Ich ließ den Kunden ausreden, zeigte Verständnis und bot sofort eine praktische Alternative an.",
+          "keywords": [
+            "ausreden",
+            "verständnis",
+            "alternative",
+            "ruhig"
+          ]
+        },
+        {
+          "tag": "الختام",
+          "nl": "Haben Sie noch Fragen an uns?",
+          "eg": "عندك أسئلة لينا؟",
+          "model": "Wie wird Kundenzufriedenheit bei Zalando gemessen?",
+          "keywords": [
+            "kundenzufriedenheit",
+            "feedback",
+            "coaching"
+          ]
+        }
+      ]
+    },
+    "booking": {
+      "label": "Booking.com — Travel",
+      "questions": [
+        {
+          "tag": "الترحيب والتعارف",
+          "nl": "Guten Tag {NAME}, willkommen bei Booking.com! Welche Sprachen sprechen Sie?",
+          "eg": "أهلاً {NAME}، مرحباً في بوكينج! بتتكلم لغات إيه؟",
+          "model": "Ich spreche Deutsch, Englisch und Arabisch und helfe internationalen Gästen sehr gerne.",
+          "keywords": [
+            "deutsch",
+            "englisch",
+            "arabisch",
+            "international"
+          ]
+        },
+        {
+          "tag": "حجز ملغي بالليل",
+          "nl": "Ein Gast steht um 23 Uhr vor einem Hotel und seine Buchung fehlt. Was tun Sie?",
+          "eg": "ضيف واقف الساعة 11 بالليل عند فندق وحجزه مش موجود. هتعمل إيه؟",
+          "model": "Ich erkenne den Stress an, verifiziere die Buchungsnummer, kontaktiere das Hotel und suche sofort eine Alternative.",
+          "keywords": [
+            "stress",
+            "buchungsnummer",
+            "hotel",
+            "alternative",
+            "dringend"
+          ]
+        },
+        {
+          "tag": "حيادية",
+          "nl": "Gast und Hotel geben sich gegenseitig die Schuld. Wie reagieren Sie?",
+          "eg": "الضيف والفندق بيلوموا بعض. بتتصرف إزاي؟",
+          "model": "Ich bleibe neutral, prüfe die Fakten in der Akte und entscheide fair nach den Richtlinien.",
+          "keywords": [
+            "neutral",
+            "fakten",
+            "richtlinien",
+            "fair"
+          ]
+        },
+        {
+          "tag": "استرداد",
+          "nl": "Wie erklären Sie, dass eine Rückerstattung 7 bis 12 Werktage dauert?",
+          "eg": "بتشرح إزاي إن الاسترداد بياخد 7 لـ 12 يوم عمل؟",
+          "model": "Ich nenne das Startdatum transparent und erkläre die Bearbeitungszeit der Banken.",
+          "keywords": [
+            "transparant",
+            "werktage",
+            "bank",
+            "bestätigung"
+          ]
+        },
+        {
+          "tag": "تعدد المهام",
+          "nl": "Wie schaffen Sie es, gleichzeitig zu chatten und den Gast zu beruhigen?",
+          "eg": "إزاي بتوفق بين الشات مع الفندق وتطمين الضيف؟",
+          "model": "Mit Einverständnis kurz auf Halten setzen und regelmäßig kurze Updates geben.",
+          "keywords": [
+            "warten",
+            "update",
+            "notizen",
+            "ruhig"
+          ]
+        },
+        {
+          "tag": "الختام",
+          "nl": "Was gefällt Ihnen an der Reisebranche?",
+          "eg": "إيه اللي بيعجبك في مجال السفر والضيافة؟",
+          "model": "Dass man echte Reisen retten und Menschen in vielen Kulturen unterstützen kann.",
+          "keywords": [
+            "reisen",
+            "kulturen",
+            "helfen"
+          ]
+        }
+      ]
+    },
+    "eon": {
+      "label": "E.ON / Vattenfall — Energie",
+      "questions": [
+        {
+          "tag": "الترحيب والتعارف",
+          "nl": "Willkommen bei E.ON, {NAME}! Warum möchten Sie im Energie-Service arbeiten?",
+          "eg": "أهلاً {NAME} في E.ON! ليه عايز تشتغل في خدمة الطاقة؟",
+          "model": "Ich erkläre komplexe Rechnungen und Tarife gerne verständlich und geduldig.",
+          "keywords": [
+            "rechnungen",
+            "tarife",
+            "verständlich",
+            "geduldig"
+          ]
+        },
+        {
+          "tag": "فاتورة عالية",
+          "nl": "Ein Kunde erschrickt über seine Jahresabrechnung. Wie erklären Sie das?",
+          "eg": "عميل اتخض من فاتورته السنوية. هتشرحله إزاي؟",
+          "model": "Ich zeige Verständnis, vergleiche Zählerstände und Abschlag und biete bei Bedarf eine Ratenzahlung an.",
+          "keywords": [
+            "zählerstand",
+            "abschlag",
+            "ratenzahlung",
+            "verständnis"
+          ]
+        },
+        {
+          "tag": "عقد ثابت أم متغير",
+          "nl": "Was ist der Unterschied zwischen festem und variablem Tarif?",
+          "eg": "إيه الفرق بين التعريفة الثابتة والمتغيرة؟",
+          "model": "Fest bleibt der Preis über die Laufzeit stabil; variabel kann er sich mit dem Markt ändern.",
+          "keywords": [
+            "fest",
+            "variabel",
+            "preis",
+            "markt"
+          ]
+        },
+        {
+          "tag": "تعديل القسط",
+          "nl": "Warum empfehlen Sie, den Abschlag rechtzeitig anzupassen?",
+          "eg": "ليه بتنصح بتعديل القسط الشهري؟",
+          "model": "Um hohe Nachzahlungen am Jahresende zu vermeiden.",
+          "keywords": [
+            "nachzahlung",
+            "abschlag",
+            "vermeiden"
+          ]
+        },
+        {
+          "tag": "إقناع بالحقائق",
+          "nl": "Wie beruhigen Sie einen Kunden mithilfe von Zahlen?",
+          "eg": "بتهدّي العميل بالأرقام إزاي؟",
+          "model": "Indem ich den Verbrauch Schritt für Schritt transparent durchgehe.",
+          "keywords": [
+            "verbrauch",
+            "schritt",
+            "transparent"
+          ]
+        },
+        {
+          "tag": "الختام",
+          "nl": "Haben Sie noch Fragen?",
+          "eg": "عندك أسئلة؟",
+          "model": "Ja, welche CRM-Systeme nutzen Sie?",
+          "keywords": [
+            "systeme",
+            "training"
+          ]
+        }
+      ]
+    },
+    "tk": {
+      "label": "TK / AOK — Krankenkasse",
+      "questions": [
+        {
+          "tag": "الترحيب والتعارف",
+          "nl": "Guten Tag {NAME}, willkommen bei der Krankenkasse! Was macht Sie hierfür geeignet?",
+          "eg": "أهلاً {NAME}، مرحباً في التأمين الصحي! إيه اللي يخليك مناسب هنا؟",
+          "model": "Ich bin empathisch, sehr sorgfältig mit Daten und ruhig in sensiblen Gesprächen.",
+          "keywords": [
+            "empathisch",
+            "sorgfältig",
+            "daten",
+            "ruhig"
+          ]
+        },
+        {
+          "tag": "خصوصية طبية",
+          "nl": "Ein Familienmitglied fragt nach Daten eines Patienten. Was prüfen Sie?",
+          "eg": "قريب مريض بيسأل عن بياناته. بتتأكد من إيه؟",
+          "model": "Wegen DSGVO darf ich ohne Vollmacht keine medizinischen oder finanziellen Details nennen.",
+          "keywords": [
+            "dsgvo",
+            "vollmacht",
+            "datenschutz",
+            "verifizierung"
+          ]
+        },
+        {
+          "tag": "تأخر تعويض",
+          "nl": "Eine Erstattung dauert länger als geplant. Wie beruhigen Sie?",
+          "eg": "تعويض اتأخر عن المتوقع. بتطمن العميل إزاي؟",
+          "model": "Ich entschuldige mich, prüfe alle Belege und nenne einen klaren Updatetermin.",
+          "keywords": [
+            "entschuldige",
+            "belege",
+            "termin",
+            "update"
+          ]
+        },
+        {
+          "tag": "شرح تغطية غير موجودة",
+          "nl": "Wie teilen Sie mit, dass eine Leistung nicht erstattet wird?",
+          "eg": "بتبلغ إزاي إن خدمة مش مغطاة؟",
+          "model": "Mit echtem Mitgefühl, klarer Erklärung der Bedingungen und möglichen Alternativen.",
+          "keywords": [
+            "mitgefühl",
+            "bedingungen",
+            "alternativen",
+            "ehrlich"
+          ]
+        },
+        {
+          "tag": "دقة البيانات",
+          "nl": "Warum ist Sorgfalt bei Versicherungsfällen so entscheidend?",
+          "eg": "ليه الدقة مهمة جداً في ملفات التأمين؟",
+          "model": "Weil Fehler direkte finanzielle oder gesundheitliche Folgen für Kunden haben können.",
+          "keywords": [
+            "fehler",
+            "genauigkeit",
+            "folgen"
+          ]
+        },
+        {
+          "tag": "الختام",
+          "nl": "Haben Sie noch Fragen?",
+          "eg": "عندك أسئلة؟",
+          "model": "Wie sieht das Coaching zur DSGVO-Compliance aus?",
+          "keywords": [
+            "coaching",
+            "dsgvo",
+            "qualität"
+          ]
+        }
+      ]
+    },
+    "n26": {
+      "label": "N26 / Deutsche Bank",
+      "questions": [
+        {
+          "tag": "الترحيب والتعارف",
+          "nl": "Willkommen bei N26, {NAME}! Erzählen Sie kurz über Ihre Stärken.",
+          "eg": "أهلاً {NAME} في N26! احكيلي عن نقاط قوتك.",
+          "model": "Ich bleibe auch bei heiklen Sicherheitsfällen absolut ruhig und strukturiert.",
+          "keywords": [
+            "sicherheit",
+            "ruhig",
+            "strukturiert",
+            "stärken"
+          ]
+        },
+        {
+          "tag": "Phishing SMS",
+          "nl": "Ein Kunde hat auf einen Phishing-Link geklickt. Was tun Sie sofort?",
+          "eg": "عميل داس على رابط تصيّد. بتعمل إيه فوراً؟",
+          "model": "Ich sperre die Karte sofort, beruhige den Kunden und erkläre Anzeige und Aktenzeichen.",
+          "keywords": [
+            "sperren",
+            "beruhigen",
+            "anzeige",
+            "aktenzeichen"
+          ]
+        },
+        {
+          "tag": "قواعد PIN/TAN",
+          "nl": "Warum darf man niemals nach PIN oder TAN fragen?",
+          "eg": "ليه ممنوع تطلب PIN أو TAN؟",
+          "model": "Das ist eine strenge Compliance- und Sicherheitsregel zum Schutz der Kunden.",
+          "keywords": [
+            "compliance",
+            "sicherheit",
+            "niemals",
+            "pin"
+          ]
+        },
+        {
+          "tag": "شروط التعويض",
+          "nl": "Wann kann eine betrügerische Zahlung erstattet werden?",
+          "eg": "إمتى بتتعوض عملية احتيال؟",
+          "model": "Bei nachweisbarem Betrug und rechtzeitiger Meldung.",
+          "keywords": [
+            "nachweisbar",
+            "betrug",
+            "rechtzeitig",
+            "erstattung"
+          ]
+        },
+        {
+          "tag": "المصداقية",
+          "nl": "Wie vermitteln Sie Sicherheit am Telefon?",
+          "eg": "إزاي بتوصل إحساس بالأمان في المكالمة؟",
+          "model": "Durch eine ruhige Stimme, klare Schritte und dokumentierte Bestätigungen.",
+          "keywords": [
+            "ruhig",
+            "klar",
+            "schritte",
+            "bestätigung"
+          ]
+        },
+        {
+          "tag": "الختام",
+          "nl": "Haben Sie noch Fragen?",
+          "eg": "عندك أسئلة؟",
+          "model": "Wie oft finden Sicherheitstrainings statt?",
+          "keywords": [
+            "training",
+            "sicherheit"
+          ]
+        }
+      ]
+    },
+    "lufthansa": {
+      "label": "Lufthansa / DB — Travel",
+      "questions": [
+        {
+          "tag": "الترحيب والتعارف",
+          "nl": "Guten Tag {NAME}, willkommen bei Lufthansa! Warum reizt Sie die Luftfahrt?",
+          "eg": "أهلاً {NAME} في لوفتهانزا! ليه بتحب مجال الطيران؟",
+          "model": "Mich begeistert es, gestressten Reisenden ruhig und kompetent weiterzuhelfen.",
+          "keywords": [
+            "reisende",
+            "ruhig",
+            "kompetent",
+            "helfen"
+          ]
+        },
+        {
+          "tag": "إلغاء رحلة",
+          "nl": "Ein Flug wurde gestrichen und ein Kunde hat einen wichtigen Termin. Was tun Sie?",
+          "eg": "رحلة اتلغت وعميل عنده ميتنج مهم. هتعمل إيه؟",
+          "model": "Ich entschuldige mich, prüfe sofort die schnellste Umbuchung und informiere ehrlich über Umsteigezeiten.",
+          "keywords": [
+            "umbuchung",
+            "schnell",
+            "umsteigezeit",
+            "ehrlich"
+          ]
+        },
+        {
+          "tag": "قانون EU261",
+          "nl": "Was sind 'außergewöhnliche Umstände'?",
+          "eg": "يعني إيه ظروف استثنائية؟",
+          "model": "Externe Ereignisse wie extremes Wetter – nicht normale technische Wartung.",
+          "keywords": [
+            "wetter",
+            "extern",
+            "wartung",
+            "eu261"
+          ]
+        },
+        {
+          "tag": "حدود الصلاحيات",
+          "nl": "Warum garantieren Sie am Telefon keine Entschädigung zu 100%?",
+          "eg": "ليه مش بتضمن التعويض 100% في المكالمة؟",
+          "model": "Um der Prüfung durch die Claim-Abteilung nicht vorzugreifen.",
+          "keywords": [
+            "vorgreifen",
+            "claim",
+            "prüfung",
+            "ehrlich"
+          ]
+        },
+        {
+          "tag": "نصيحة شنطة اليد",
+          "nl": "Warum warnen Sie vor knappen Umsteigezeiten mit Aufgabegepäck?",
+          "eg": "ليه بتحذر من الترانزيت الضيق مع شنطة الشحن؟",
+          "model": "Damit der Kunde Wertsachen wie Laptop ins Handgepäck nimmt.",
+          "keywords": [
+            "handgepäck",
+            "laptop",
+            "transparenz"
+          ]
+        },
+        {
+          "tag": "الختام",
+          "nl": "Haben Sie noch Fragen?",
+          "eg": "عندك أسئلة؟",
+          "model": "Wie läuft das Onboarding für Reservierungssysteme ab?",
+          "keywords": [
+            "onboarding",
+            "systeme"
+          ]
+        }
+      ]
+    },
+    "vodafone": {
+      "label": "Vodafone — Support",
+      "questions": [
+        {
+          "tag": "الترحيب والتعارف",
+          "nl": "Hallo {NAME}, willkommen bei Vodafone! Stellen Sie sich kurz vor.",
+          "eg": "أهلاً {NAME} في فودافون! عرّفنا بنفسك.",
+          "model": "Ich habe Spaß an technischer Fehlersuche und klarer Kommunikation mit Kunden.",
+          "keywords": [
+            "fehlersuche",
+            "kommunikation",
+            "kunden",
+            "erfahrung"
+          ]
+        },
+        {
+          "tag": "مفيش نت في ألمانيا",
+          "nl": "Ein Kunde kann telefonieren, hat aber kein mobiles Internet. Was prüfen Sie?",
+          "eg": "عميل بيتصل بس مفيش نت. بتشيك إيه؟",
+          "model": "Tarif, mobile Daten, Flugmodus und danach die APN-Einstellungen.",
+          "keywords": [
+            "tarif",
+            "flugmodus",
+            "apn",
+            "einstellungen"
+          ]
+        },
+        {
+          "tag": "تجوال خارجي",
+          "nl": "Kein Internet in Spanien trotz aktivem Tarif – erster Schritt?",
+          "eg": "مفيش نت في إسبانيا رغم الباقة — أول خطوة؟",
+          "model": "Datenroaming prüfen, Gerät neu starten und ggf. manuell ein Netz wählen.",
+          "keywords": [
+            "datenroaming",
+            "neustart",
+            "netz",
+            "manuell"
+          ]
+        },
+        {
+          "tag": "عميل غاضب متكرر",
+          "nl": "Ein Kunde ruft zum vierten Mal wegen derselben Störung an. Wie reagieren Sie?",
+          "eg": "عميل بيتصل لرابع مرة لنفس العطل. بتعمل إيه؟",
+          "model": "Ich entschuldige mich aufrichtig, lese alle alten Tickets und übernehme Verantwortung bis zur Lösung.",
+          "keywords": [
+            "entschuldige",
+            "tickets",
+            "verantwortung",
+            "lösung"
+          ]
+        },
+        {
+          "tag": "إدارة الوقت",
+          "nl": "Wie kombinieren Sie Freundlichkeit mit kurzer Gesprächsdauer?",
+          "eg": "إزاي بتجمع بين اللطف وسرعة المكالمة؟",
+          "model": "Durch strukturiertes Fragenstellen und aktives Zuhören.",
+          "keywords": [
+            "strukturiert",
+            "zuhören",
+            "freundlich"
+          ]
+        },
+        {
+          "tag": "الختام",
+          "nl": "Haben Sie noch Fragen?",
+          "eg": "عندك أسئلة؟",
+          "model": "Welche Entwicklungsmöglichkeiten gibt es nach dem ersten Jahr?",
+          "keywords": [
+            "entwicklung",
+            "teamleiter"
+          ]
+        }
+      ]
+    }
+  }
+}

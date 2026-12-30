@@ -1,0 +1,172 @@
+[
+  {
+    "id": "de-ivq-1",
+    "date": "2026-12-25",
+    "source": "SprachStark HR",
+    "level": "B2",
+    "qNl": "Ein Kunde ruft wütend an, weil sein Paket laut Tracking zugestellt ist, er aber nichts erhalten hat. Was ist der erste richtige Schritt?",
+    "qEg": "عميل بيتصل غاضب لأن التتبع كاتب الطرد اتسلم، بس هو مستلمش حاجة. إيه الخطوة الأولى الصح؟",
+    "options": [
+      "Sagen, dass der Fahrer niemals Fehler macht",
+      "Frustration anerkennen, sich entschuldigen, Vorgehen erklären und einen Zeitrahmen nennen",
+      "Ohne Verifizierung sofort auflegen",
+      "Nach dem Passwort des Kunden fragen"
+    ],
+    "correct": 1,
+    "explainNl": "Die De-Eskalationsformel lautet: anerkennen, entschuldigen, Lösung erklären, Zeitrahmen geben.",
+    "explainEg": "معادلة التهدئة: تعترف بمشاعره، تعتذر، تشرح هتعمل إيه، وتديله إطار زمني."
+  },
+  {
+    "id": "de-ivq-2",
+    "date": "2026-12-25",
+    "source": "SprachStark HR",
+    "level": "B2",
+    "qNl": "Ein Kunde fragt: 'Soll ich Ihnen mein Passwort oder meine PIN geben?' Was ist die einzige richtige Antwort?",
+    "qEg": "عميل بيسأل: 'أديلك الباسورد أو الـ PIN؟' إيه الرد الوحيد الصح؟",
+    "options": [
+      "Ja, dann geht es schneller",
+      "Schicken Sie es per E-Mail",
+      "Nein, teilen Sie niemals Ihr Passwort oder Ihre PIN – auch nicht mit Mitarbeitern",
+      "Nur die ersten vier Zeichen"
+    ],
+    "correct": 2,
+    "explainNl": "Aus Sicherheitsgründen fragt ein Kundenservice-Mitarbeiter niemals nach Passwörtern oder PINs.",
+    "explainEg": "لأسباب أمنية، موظف خدمة العملاء عمره ما بيطلب الباسورد أو الـ PIN."
+  },
+  {
+    "id": "de-ivq-3",
+    "date": "2026-12-25",
+    "source": "SprachStark HR",
+    "level": "B1",
+    "qNl": "Ein Kunde ist im Ausland und hat trotz aktivem Tarif kein mobiles Internet. Was prüfen Sie zuerst?",
+    "qEg": "عميل بره ألمانيا ومعندوش نت موبايل رغم إن باقته شغالة. تشيك إيه الأول؟",
+    "options": [
+      "Ob der Kunde einen neuen Vertrag will",
+      "Ob Datenroaming aktiviert ist und das Gerät neu gestartet wurde",
+      "Ob er seinen Ausweis dabei hat",
+      "Die Farbe des Smartphones"
+    ],
+    "correct": 1,
+    "explainNl": "Im Ausland ist Datenroaming oft deaktiviert. Einschalten und Neustart lösen die meisten Fälle.",
+    "explainEg": "بره البلد غالباً الـ Roaming مقفول — تشغله وترستر التليفون."
+  },
+  {
+    "id": "de-ivq-4",
+    "date": "2026-12-25",
+    "source": "SprachStark HR",
+    "level": "B2",
+    "qNl": "Die SIM-Karte ist nach drei falschen PIN-Eingaben gesperrt. Welche Warnung gehört zur PUK-Ausgabe?",
+    "qEg": "الشريحة اتقفلت بعد 3 محاولات PIN غلط. إيه التحذير المهم مع كود الـ PUK؟",
+    "options": [
+      "Nach zehn falschen PUK-Versuchen wird die SIM dauerhaft gesperrt",
+      "Die PUK gilt nur sonntags",
+      "Sie müssen ein neues Handy kaufen",
+      "Geben Sie die PUK an Nachbarn weiter"
+    ],
+    "correct": 0,
+    "explainNl": "Nach der Verifizierung teilt man den PUK mit und warnt vor der endgültigen Sperre nach 10 Fehlversuchen.",
+    "explainEg": "بعد 10 محاولات PUK غلط الشريحة بتتوقف نهائياً."
+  },
+  {
+    "id": "de-ivq-5",
+    "date": "2026-12-25",
+    "source": "SprachStark HR",
+    "level": "C1",
+    "qNl": "HR fragt: 'Wo sehen Sie sich in fünf Jahren?' Welche Antwort wirkt strategisch am stärksten?",
+    "qEg": "الـ HR سأل: 'شايف نفسك فين بعد 5 سنين؟' إيه أقوى إجابة؟",
+    "options": [
+      "In einem anderen Land nächstes Jahr",
+      "Ich möchte mich innerhalb dieses Unternehmens weiterentwickeln und langfristig wachsen",
+      "Das ist mir egal",
+      "Auf Ihrem Stuhl"
+    ],
+    "correct": 1,
+    "explainNl": "Unternehmen investieren in Training und schätzen loyale Bewerber mit Entwicklungswunsch.",
+    "explainEg": "الشركات بتفضل موظف عايز يكبر ويستمر جوه نفس الشركة."
+  },
+  {
+    "id": "de-ivq-6",
+    "date": "2026-12-25",
+    "source": "SprachStark HR",
+    "level": "B2",
+    "qNl": "Was tun Sie im Bewerbungsgespräch, wenn Sie eine Frage nicht vollständig verstanden haben?",
+    "qEg": "تعمل إيه في الإنترفيو لو مفهمتش سؤال بالكامل؟",
+    "options": [
+      "Schweigen",
+      "Irgendetwas raten",
+      "Höflich bitten: 'Könnten Sie die Frage bitte wiederholen oder anders formulieren?'",
+      "Ohne Nachfrage auf Englisch wechseln"
+    ],
+    "correct": 2,
+    "explainNl": "Höfliches Nachfragen zeigt Professionalität und Ehrlichkeit.",
+    "explainEg": "اطلب الإعادة بأدب — ده بيبين احترافية ومصداقية."
+  },
+  {
+    "id": "de-ivq-7",
+    "date": "2026-12-25",
+    "source": "SprachStark HR",
+    "level": "B2",
+    "qNl": "Welche Struktur eignet sich am besten für die Frage 'Erzählen Sie von einem schwierigen Kunden'?",
+    "qEg": "إيه أفضل طريقة تجاوب بيها على سؤال 'احكي عن عميل صعب'؟",
+    "options": [
+      "Den Kunden beschuldigen",
+      "Die STAR-Methode: Situation, Aufgabe, Aktion, Ergebnis",
+      "Eine lange allgemeine Geschichte",
+      "Die Frage überspringen"
+    ],
+    "correct": 1,
+    "explainNl": "Die STAR-Methode macht dein Beispiel konkret, klar und messbar.",
+    "explainEg": "طريقة STAR (موقف ← مهمة ← خطوة عملية ← نتيجة)."
+  },
+  {
+    "id": "de-ivq-8",
+    "date": "2026-12-25",
+    "source": "SprachStark HR",
+    "level": "B2",
+    "qNl": "Wie nennt man eine eigene Schwäche im deutschen HR-Gespräch am klügsten?",
+    "qEg": "إزاي تتكلم عن نقطة ضعفك بذكاء في إنترفيو ألماني؟",
+    "options": [
+      "Behaupten, man habe keine Schwächen",
+      "Ein echtes Lernfeld nennen und sofort zeigen, wie man aktiv daran arbeitet",
+      "Sagen, man kommt immer zu spät",
+      "Alte Kollegen kritisieren"
+    ],
+    "correct": 1,
+    "explainNl": "Selbstreflexion mit konkreter Verbesserung überzeugt Recruiter.",
+    "explainEg": "خليك صريح وبيّن إنت بتحسّنها عملياً إزاي."
+  },
+  {
+    "id": "de-ivq-9",
+    "date": "2026-12-25",
+    "source": "SprachStark HR",
+    "level": "C1",
+    "qNl": "Ein Kunde ruft zum dritten Mal an und verlangt einen Vorgesetzten. Wie übergeben Sie das Gespräch?",
+    "qEg": "عميل بيتصل لتالت مرة ومصمم يكلم مدير. بتحوّل المكالمة إزاي؟",
+    "options": [
+      "Kalt weiterleiten ohne Info",
+      "Warm Transfer: alle Falldaten dem Teamleiter übergeben, damit der Kunde nichts wiederholen muss",
+      "Morgen nochmal anrufen lassen",
+      "Sagen, der Chef hat keine Zeit"
+    ],
+    "correct": 1,
+    "explainNl": "Eine warme Übergabe (Warm Transfer) reduziert Frust und zeigt Professionalität.",
+    "explainEg": "التحويل الدافي (Warm Transfer) بيمنع العميل إنه يعيد القصة."
+  },
+  {
+    "id": "de-ivq-10",
+    "date": "2026-12-25",
+    "source": "SprachStark HR",
+    "level": "B1",
+    "qNl": "Welche Anrede ist im deutschen Kundenservice standardmäßig üblich, wenn nicht anders vereinbart?",
+    "qEg": "إيه صيغة المخاطبة الأساسية في خدمة العملاء الألماني؟",
+    "options": [
+      "Du",
+      "Sie",
+      "Ihr",
+      "Hey Kumpel"
+    ],
+    "correct": 1,
+    "explainNl": "Im professionellen deutschen Kundenservice startet man immer höflich mit 'Sie'.",
+    "explainEg": "دايماً ابدأ بـ Sie الرسمية الاحترافية."
+  }
+]

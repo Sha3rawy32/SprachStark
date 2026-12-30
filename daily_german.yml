@@ -1,0 +1,39 @@
+name: Generate Daily German Content (Calls + HR)
+
+on:
+  schedule:
+    # 04:00 UTC = 06:00 AM Cairo time
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate today's German calls, HR MCQs, and HR voice interviews
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 generate_daily.py
+
+      - name: Commit and push updated daily JSON files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add passages.json interview_daily.json hr_daily.json
+          if git diff --cached --quiet; then
+            echo "No new changes to commit."
+          else
+            git commit -m "Update daily German calls & HR interviews ($(date -u +%Y-%m-%d))"
+            git push
+          fi

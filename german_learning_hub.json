@@ -1,0 +1,945 @@
+{
+  "kundentypen": [
+    {
+      "de": "Der Feilscher",
+      "ar": "العميل المساوم / الفصال",
+      "desc": "يطلب خصومات أو عروض باستمرار ويقارن بالأسعار الأخرى.",
+      "tip_de": "Ich verstehe, dass Ihnen ein gutes Preis-Leistungs-Verhältnis wichtig ist. Schauen wir gemeinsam, welches Paket oder welcher Vorteil aktuell am besten zu Ihnen passt.",
+      "tip_ar": "افهم إنه بيدور على أفضل قيمة، ووضح له العرض الرسمي المتاح بدون وعود خارج السيستم."
+    },
+    {
+      "de": "Der ärgerliche Kunde",
+      "ar": "العميل الغاضب / المنفعل",
+      "desc": "يدخل المكالمة وهو غاضب بسبب مشكلة متكررة أو تأخير.",
+      "tip_de": "Es tut mir aufrichtig leid, dass Sie diese Unannehmlichkeit hatten. Ich kümmere mich jetzt persönlich darum und wir finden gemeinsam eine Lösung.",
+      "tip_ar": "خليك هادي تماماً، متقاطعهوش، ابدأ بالتعاطف (Empathie) وبعدين ادخل فوراً في الحل."
+    },
+    {
+      "de": "Der Fragensteller",
+      "ar": "العميل كثير الأسئلة",
+      "desc": "يسأل عن كل تفصيلة صغيرة في الخدمة أو الفاتورة أو الشروط.",
+      "tip_de": "Sehr gerne erkläre ich Ihnen das Schritt für Schritt. Gibt es noch einen Punkt, den wir gemeinsam klären sollen?",
+      "tip_ar": "جاوب بصبر ووضوح وبشكل منظم، وفي الآخر لخّص النقط المهمة."
+    },
+    {
+      "de": "Der Unentschlossene",
+      "ar": "العميل المتردد",
+      "desc": "لا يستطيع اتخاذ قرار بين عرضين أو يخشى اختيار الخطة الخطأ.",
+      "tip_de": "Kein Problem, nehmen Sie sich gerne kurz Zeit. Darf ich Ihnen die zwei wichtigsten Vorteile im Vergleich zusammenfassen?",
+      "tip_ar": "متضغطش عليه، لخّصله اختيارين بس بوضوح واقترح عليه الأنسب لاحتياجه."
+    },
+    {
+      "de": "Der Misstrauische",
+      "ar": "العميل الشكاك",
+      "desc": "لا يثق بسرعة في الوعود ويطلب ضمانات وأدلة مكتوبة.",
+      "tip_de": "Ich verstehe Ihre Vorsicht vollkommen. Alle Konditionen sende ich Ihnen direkt schriftlich per E-Mail zur Kontrolle zu.",
+      "tip_ar": "ارسل له كل حاجة مكتوبة على الإيميل وخلي كلامك شفاف وموثق بأرقام وتواريخ."
+    },
+    {
+      "de": "Der Ja-Sager",
+      "ar": "العميل الموافق على طول",
+      "desc": "يقول (نعم، تمام) باستمرار لكن ممكن لا يكون فاهم كل الشروط.",
+      "tip_de": "Darf ich die wichtigsten Punkte noch einmal kurz zusammenfassen, damit wir sicher sind, dass alles zu 100 % passt?",
+      "tip_ar": "اطلب منه تأكيد فهمه للخطوات المهمة عشان متظهرش شكوى بعدين."
+    },
+    {
+      "de": "Der Eilige",
+      "ar": "العميل المستعجل",
+      "desc": "وقته ضيق جداً وعايز الإجابة والحل في ثوانٍ بدون مقدمات.",
+      "tip_de": "Ich halte mich ganz kurz: Das Problem ist geprüft, die Lösung dauert zwei Minuten und ich schicke Ihnen die Bestätigung per E-Mail.",
+      "tip_ar": "اختصر جداً، ادخل في النتيجة والخطوة الجاية فوراً."
+    },
+    {
+      "de": "Der Schüchterne",
+      "ar": "العميل الخجول / الهادي",
+      "desc": "صوته منخفض أو يتردد في شرح مشكلته كاملة.",
+      "tip_de": "Lassen Sie sich gerne Zeit, ich höre Ihnen aufmerksam zu. Erklären Sie mir einfach in Ruhe, was genau passiert ist.",
+      "tip_ar": "شجعه بنبرة دافية وأسئلة مفتوحة بسيطة ومتستعجلوش."
+    },
+    {
+      "de": "Der Gewissenhafte",
+      "ar": "العميل الدقيق / المنظم",
+      "desc": "يركز في الأرقام والتواريخ والقوانين وكل حرف في العقد.",
+      "tip_de": "Hier sind die genauen Daten: Bestellnummer, Lieferdatum und die exakte Frist für Ihre Rücksendung.",
+      "tip_ar": "ديله أرقام وتواريخ وحقائق دقيقة بالمللي."
+    },
+    {
+      "de": "Der Vielredner",
+      "ar": "العميل كثير الكلام (الرغاي)",
+      "desc": "يخرج عن الموضوع ويحكي تفاصيل شخصية طويلة.",
+      "tip_de": "Vielen Dank für die offenen Worte! Damit ich Ihr Anliegen schnell lösen kann, komme ich kurz zurück auf Ihre Bestellung.",
+      "tip_ar": "اسمع باحترام وبعدين ارجع بلطف لموضوع المكالمة الرئيسي."
+    },
+    {
+      "de": "Der Besserwisser",
+      "ar": "العميل اللي فاكر نفسه فاهم كل حاجة",
+      "desc": "يصحح لك الكلام أو يقول إنه يعرف القوانين أحسن منك.",
+      "tip_de": "Sie sind wirklich gut informiert! Laut unserem aktuellen Systemstand können wir genau diesen Weg jetzt direkt für Sie aktivieren.",
+      "tip_ar": "متدخلش معاه في جدال، اعترف بمعلوماته واستخدم السيستم واللوائح الرسمية بأدب."
+    }
+  ],
+  "call_scenarios": [
+    {
+      "id": "callya-roaming",
+      "brand": "Telekom / Vodafone CallYa",
+      "title": "Roaming im Ausland",
+      "ar": "تشغيل التجوال قبل السفر للخارج",
+      "summary": "العميل مسافر فرنسا أو إسبانيا الأسبوع القادم ويريد استخدام الإنترنت والمكالمات بدون رسوم مفاجئة.",
+      "steps": [
+        "Begrüßung & Name erfragen",
+        "Kundennummer / Rufnummer & Kundenkennwort prüfen",
+        "Aktuelles Roaming-Paket im EU-Ausland erklären",
+        "Datenroaming am Handy prüfen & Bestätigung per SMS senden"
+      ],
+      "sample": "Schönen guten Tag, CallYa-Team, mein Name ist Thomas Wagner. Wie kann ich Ihnen helfen? — Ich prüfe sofort Ihren Tarif für das EU-Roaming. Innerhalb der EU telefonieren und surfen Sie zu denselben Konditionen wie in Deutschland."
+    },
+    {
+      "id": "callya-sim1",
+      "brand": "Telekom / Vodafone CallYa",
+      "title": "Kartentausch 1 (Defekte SIM)",
+      "ar": "استبدال شريحة تالفة أو لا تعمل",
+      "summary": "الشريحة لا تظهر شبكة بعد تجربة إعادة التشغيل أو وضعها في هاتف آخر.",
+      "steps": [
+        "Empathie zeigen",
+        "Verifikation (Geburtsdatum + Adresse + Kundenkennwort)",
+        "SIM-Tausch kostenlos im System auslösen",
+        "Lieferzeit 2–3 Werktage & Aktivierung erklären"
+      ],
+      "sample": "Es tut mir leid, dass Ihre SIM-Karte nicht mehr funktioniert. Ich veranlasse gerne sofort eine kostenlose Ersatzkarte für Sie. Die neue Karte trifft in zwei bis drei Werktagen per Post ein."
+    },
+    {
+      "id": "callya-sim2",
+      "brand": "Telekom / Vodafone CallYa",
+      "title": "Kartentausch 2 (Handy verloren / gestohlen)",
+      "ar": "إيقاف شريحة مفقودة أو مسروقة فوراً",
+      "summary": "العميل فقد هاتفه أو سُرق ويحتاج إيقاف الشريحة لحماية رصيده وبياناته.",
+      "steps": [
+        "Sofortige Sperrung der alten SIM-Karte",
+        "Identität sicher prüfen",
+        "Ersatz-SIM oder eSIM anbieten",
+        "Hinweis zu neuem Passwort & Sicherheit"
+      ],
+      "sample": "Keine Sorge, wir sperren Ihre alte Karte sofort, damit niemand sie missbrauchen kann. Anschließend sende ich Ihnen eine neue Ersatzkarte an Ihre hinterlegte Adresse."
+    },
+    {
+      "id": "callya-netz",
+      "brand": "Telekom / Vodafone CallYa",
+      "title": "Netzeinschränkung / Störung",
+      "ar": "عطل عام في الشبكة منذ الصباح",
+      "summary": "العميل ليس لديه شبكة أو إنترنت ويشتكي من انقطاع الخدمة في منطقته.",
+      "steps": [
+        "Postleitzahl abfragen & Netzstörung prüfen",
+        "Zeitraum der voraussichtlichen Behebung nennen",
+        "Flugmodus / Neustart empfehlen",
+        "Kulanz oder SMS-Benachrichtigung anbieten"
+      ],
+      "sample": "Ich sehe in Ihrem Postleitzahlenbereich tatsächlich eine vorübergehende Störung. Unsere Techniker arbeiten bereits mit Hochdruck an der Behebung. Soll ich Sie per SMS informieren, sobald das Netz wieder stabil ist?"
+    },
+    {
+      "id": "callya-tarif",
+      "brand": "Telekom / Vodafone CallYa",
+      "title": "Tarifwechsel",
+      "ar": "تغيير باقة الموبايل",
+      "summary": "العميل يريد باقة بإنترنت أكبر أو سعر أقل شهرياً.",
+      "steps": [
+        "Nutzungsverhalten kurz abfragen",
+        "Zwei passende Tarife klar vergleichen",
+        "Kosten, Datenvolumen & Laufzeit transparent nennen",
+        "Wechsel bestätigen & Zusammenfassung senden"
+      ],
+      "sample": "Für Ihr Datenvolumen passt der größere Tarif optimal: Sie erhalten deutlich mehr Gigabyte zum monatlichen Festpreis und können jederzeit flexibel kündigen."
+    },
+    {
+      "id": "callya-pay",
+      "brand": "Telekom / Vodafone CallYa",
+      "title": "Mobiles Bezahlen / Drittanbieter",
+      "ar": "مشكلة الدفع عبر الموبايل أو خصم طرف ثالث",
+      "summary": "العميل لاحظ خصماً من تطبيق أو يريد تفعيل/إلغاء الدفع من رصيد الموبايل.",
+      "steps": [
+        "Abbuchung im System genau prüfen",
+        "Drittanbietersperre anbieten",
+        "Bei Bedarf Stornierung / Rückerstattung erklären",
+        "Bestätigung schriftlich per E-Mail"
+      ],
+      "sample": "Ich kann die Drittanbietersperre sofort kostenlos für Ihre Rufnummer aktivieren, sodass künftig keine ungewollten Abbuchungen mehr über Ihr Guthaben erfolgen."
+    },
+    {
+      "id": "booking-roleplay",
+      "brand": "Booking.com / Expedia",
+      "title": "Hotel & Reise Rollenspiele (7 Fälle)",
+      "ar": "سيناريوهات الحجز والفنادق والتعويضات",
+      "summary": "تشمل: إلغاء الحجز مجاناً، تغيير موعد السفر، غرفة غير مطابقة للصور، فقدان الأمتعة، خطأ في السعر، تأخر الطيران، وتأكيد الفاتورة.",
+      "steps": [
+        "Buchungsnummer & E-Mail-Adresse abfragen",
+        "Stornierungsbedingungen freundlich prüfen",
+        "Kontakt zum Hotel/Partner aufnehmen",
+        "Schriftliche Bestätigung & ggf. Alternative anbieten"
+      ],
+      "sample": "Ich verstehe Ihren Ärger über die abweichende Zimmerkategorie vollkommen. Lassen Sie mich sofort mit dem Hotel Rücksprache halten, damit wir entweder ein kostenloses Upgrade oder eine faire Alternative für Sie finden."
+    }
+  ],
+  "amazon_playbook": [
+    {
+      "title": "Paket zu spät (DHL / Post / WMS)",
+      "ar": "تأخير الشحنة وطلب المتابعة",
+      "de": "Ich habe in meinem System nachgeschaut und sehe, dass sich Ihre Sendung leider verzögert. Daher habe ich eine Zustellerbefragung erstellt. Bitte warten Sie noch kurz – sollte das Paket bis zum genannten Datum nicht eintreffen, erhalten Sie selbstverständlich eine Erstattung oder Ersatzlieferung."
+    },
+    {
+      "title": "Artikel beschädigt / defekt",
+      "ar": "المنتج وصل مكسور أو تالف",
+      "de": "Es tut mir sehr leid, dass Ihr Artikel beschädigt angekommen ist. Sie müssen nichts extra bezahlen: Ich erstelle Ihnen direkt eine kostenlose Rücksendung und veranlasse nach Wunsch sofort einen Ersatz oder eine vollständige Rückerstattung."
+    },
+    {
+      "title": "Der Kunde ist stinksauer",
+      "ar": "امتصاص غضب عميل منزعج جداً",
+      "de": "Als Kunde kann ich Ihren Ärger wirklich gut verstehen. Ihre Zufriedenheit ist uns sehr wichtig, deshalb kümmere ich mich jetzt persönlich um Ihre Beschwerde und finde sofort die schnellste Lösung für Sie."
+    },
+    {
+      "title": "Rechnungsadresse ändern",
+      "ar": "تعديل عنوان الفاتورة",
+      "de": "Gerne prüfe ich für Sie, ob die Rechnung noch angepasst werden kann. Sobald die Bestellung versendet wurde, können wir eine korrigierte Rechnung über Ihr Kundenkonto bzw. den Support bereitstellen."
+    },
+    {
+      "title": "Nicht auf Lager",
+      "ar": "المنتج غير متوفر حالياً بالمخزن",
+      "de": "Aktuell ist dieser Artikel leider nicht auf Lager. Ich schlage Ihnen gerne eine gleichwertige Alternative vor oder aktiviere eine Benachrichtigung, sobald er wieder verfügbar ist."
+    },
+    {
+      "title": "Sendung laut Tracking zugestellt",
+      "ar": "السيستم بيقول تم التسليم لكن العميل ما استلمش",
+      "de": "Laut Sendungsverfolgung wurde das Paket bereits zugestellt. Könnten Sie bitte kurz prüfen, ob es eventuell bei Nachbarn, der Familie oder einem sicheren Ablageort abgegeben wurde? Falls nicht, starten wir direkt eine Nachforschung."
+    },
+    {
+      "title": "Zahlungsart abgelehnt (Bankeinzug / Kreditkarte)",
+      "ar": "رفض وسيلة الدفع",
+      "de": "Die Zahlung wurde leider von der Bank nicht freigegeben. Bitte prüfen Sie kurz Ihre Daten in der Kontoübersicht oder wählen Sie alternativ eine andere Zahlungsart, damit Ihre Bestellung sofort weiterbearbeitet wird."
+    },
+    {
+      "title": "Unbekannte Abbuchung / Fremdzugriff",
+      "ar": "خصم غير معروف أو اختراق للحساب",
+      "de": "Ich nehme Ihre Sicherheit sehr ernst. Ich schütze Ihr Konto sofort, leite die Überprüfung der unbekannten Abbuchung ein und empfehle Ihnen, anschließend das Passwort zu ändern sowie die Zwei-Schritte-Verifizierung zu aktivieren."
+    },
+    {
+      "title": "Passwort vergessen / Zwei-Schritte-Verifizierung",
+      "ar": "إعادة تعيين الباسورد والتحقق بخطوتين",
+      "de": "Ich sende Ihnen direkt einen sicheren Link zum Zurücksetzen Ihres Passworts an Ihre registrierte E-Mail-Adresse. Für zusätzlichen Schutz richten wir im Anschluss die Zwei-Schritte-Verifizierung ein."
+    },
+    {
+      "title": "4 Rücksende-Alternativen (Amazon)",
+      "ar": "الأربع طرق لإرجاع المنتج",
+      "de": "1) DHL Rücksendeetikett ausdrucken · 2) Mobiler QR-Code (ohne Drucker) · 3) Abholung an der Haustür vereinbaren · 4) Selbst-Retoure (Rücksendekosten werden nach Beleg geprüft/erstattet)."
+    }
+  ],
+  "interview_guide": {
+    "structure": [
+      {
+        "step": "1",
+        "de": "Begrüßung",
+        "ar": "تحية احترافية بالصيغة الرسمية (Sie) واسم الشركة واسمك."
+      },
+      {
+        "step": "2",
+        "de": "Zusammenfassung",
+        "ar": "لخّص مشكلة العميل بكلماتك لتؤكد له إنك فهمته 100%."
+      },
+      {
+        "step": "3",
+        "de": "Empathie zeigen",
+        "ar": "أظهر تفهماً لمشاعره: 'Ich kann Ihren Ärger gut verstehen.'"
+      },
+      {
+        "step": "4",
+        "de": "Lösung",
+        "ar": "قدّم الحل العملي الواضح خطوة بخطوة بدون وعود وهمية."
+      },
+      {
+        "step": "5",
+        "de": "Abschluss",
+        "ar": "تأكد إن مفيش أسئلة تانية وانهي المكالمة بلطف وتقدير."
+      }
+    ],
+    "golden_rules": [
+      "استخدم دائماً صيغة الاحترام (Sie) وممنوع تماماً استخدام (Du) مع العميل أو الـ HR.",
+      "تجنب قول كلمة 'Nein' بشكل مباشر — استخدم بدائل إيجابية مثل 'Leider ist das aktuell nicht möglich, aber ich biete Ihnen gerne Folgendes an...'",
+      "ركّز في إجابتك على (Problem verstehen → Ruhig bleiben → Lösung anbieten).",
+      "في الـ Rollenspiel، لو ما فهمتش كلمة اطلب بهدوء إعادة الجملة: 'Könnten Sie das bitte kurz wiederholen?'"
+    ],
+    "redemittel": [
+      {
+        "de": "Obwohl ..., ... / ..., trotzdem ...",
+        "ar": "ربط الجمل باحترافية: على الرغم من ... إلا أن ..."
+      },
+      {
+        "de": "Ich werde mich sofort darum kümmern.",
+        "ar": "هتابع الموضوع ده لحضرتك حالاً."
+      },
+      {
+        "de": "Einen kleinen Moment bitte, ich prüfe das direkt im System.",
+        "ar": "لحظة واحدة من فضلك، هراجع ده فوراً على السيستم."
+      },
+      {
+        "de": "Vielen Dank für Ihre Geduld.",
+        "ar": "شكراً جداً لحضرتك على صبرك."
+      },
+      {
+        "de": "Kann ich sonst noch etwas für Sie tun?",
+        "ar": "في أي حاجة تانية أقدر أساعد حضرتك بيها؟"
+      },
+      {
+        "de": "Sie können das selbstverständlich auch schriftlich reklamieren.",
+        "ar": "حضرتك تقدر طبعاً تقدم شكوى مكتوبة كمان."
+      }
+    ]
+  },
+  "hr_questions_bank": [
+    {
+      "cat": "1. Persönliche Fragen & deutsche Sprache",
+      "ar": "الأسئلة الشخصية واللغة الألمانية",
+      "items": [
+        "Stellen Sie sich bitte kurz vor.",
+        "Was haben Sie gestern gemacht?",
+        "Womit sind Sie bei sich selbst unzufrieden und was möchten Sie verbessern, und womit sind Sie zufrieden (Stärken und Schwächen)?",
+        "Warum, wann, wie und wo haben Sie Deutsch gelernt? (Welches Niveau / Zertifikat?)",
+        "Wie verbessern und entwickeln Sie Ihre Sprachkenntnisse weiter?",
+        "Welchen Podcast hören Sie regelmäßig?",
+        "Was sind die kulturellen Unterschiede zwischen Ägypten und Deutschland?",
+        "Wer ist Ihr Vorbild und warum?",
+        "Was war das größte Hindernis in Ihrem Leben und wie haben Sie es überwunden?",
+        "Wie gehen Sie damit um, wenn Sie bei etwas scheitern?",
+        "Erzählen Sie von einer schwierigen Situation in Ihrem Leben.",
+        "Wie würden Ihre Freunde Sie beschreiben?",
+        "Möchten Sie nach Deutschland reisen oder ziehen? Warum?",
+        "Was ist Ihr Lieblingsfilm?",
+        "Was haben Sie in Ihrem letzten Urlaub gemacht?",
+        "Wann haben Sie Ihren letzten Einstufungstest gemacht?",
+        "Haben Sie schon einmal eine Präsentation gehalten?"
+      ]
+    },
+    {
+      "cat": "2. Beschreibungs- & Spontanfragen",
+      "ar": "أسئلة الوصف والبديهة السريعة",
+      "items": [
+        "Nennen Sie 3 Vor- und 3 Nachteile Ihres Wohngebiets bzw. Stadtteils.",
+        "Beschreiben Sie Ihr Handy und wofür Sie es nutzen.",
+        "Beschreiben Sie Ihre Wohnung.",
+        "Beschreiben Sie Ihre Familie.",
+        "Haben Sie ein Haustier? Was sind die Vor- und Nachteile von Haustieren?",
+        "Ist die deutsche Küche genauso berühmt wie die italienische oder chinesische Küche?",
+        "Was sind die Vor- und Nachteile von Onlineshopping / Online-Einkäufen?",
+        "Welche Probleme können für Kunden beim Onlineshopping auftreten? Haben Sie selbst eine Erfahrung damit gemacht?",
+        "Was würden Sie tun, wenn Sie eine Million Dollar hätten? Würden Sie mir etwas davon leihen?",
+        "Wenn Sie ein Flugticket innerhalb Ägyptens, ins Ausland oder nach Deutschland hätten: Wohin würden Sie fliegen und warum?"
+      ]
+    },
+    {
+      "cat": "3. Berufserfahrung, Studium & Callcenter",
+      "ar": "الخبرة والدراسة والعمل في الكول سنتر",
+      "items": [
+        "Wo haben Sie bisher gearbeitet und warum haben Sie Ihren letzten Job verlassen?",
+        "Erzählen Sie von Ihrer letzten Arbeit: Was haben Sie daraus gelernt?",
+        "Warum arbeiten Sie nicht in Ihrem eigentlichen Studienbereich?",
+        "Wie sieht ein guter Arbeitstag für Sie aus?",
+        "Warum möchten Sie bei uns arbeiten und was können Sie uns bieten?",
+        "Warum möchten Sie im Callcenter arbeiten und nicht z. B. im Tourismus?",
+        "Welche Vorteile hat die Arbeit im Callcenter? Was sind Ihre Gehaltsvorstellungen?",
+        "Was sind Ihre Ziele im Leben und im Callcenter (und danach)?",
+        "Was verstehen Sie unter dem Begriff ‚Kundenservice‘?",
+        "Welche Eigenschaften sollte ein guter Kundenservice-Agent mitbringen?",
+        "Haben Sie selbst schon einmal einen Kundenservice kontaktiert?",
+        "Was halten Sie von Konflikten am Arbeitsplatz?",
+        "Arbeiten Sie gerne im Team? Was verstehen Sie unter Teamarbeit?",
+        "Was werden Sie tun, wenn Sie bei uns angenommen werden?",
+        "Was bedeuten die Begriffe ‚Ersatz‘ und ‚Erstattung‘?"
+      ]
+    },
+    {
+      "cat": "4. Rollenspiele & Umgang mit Kunden",
+      "ar": "الرول بلاي والتعامل مع العملاء",
+      "items": [
+        "Wie gehen Sie mit einem unzufriedenen oder verärgerten Kunden um?",
+        "Was tun Sie, wenn Sie einen Kunden nicht verstehen?",
+        "Wie reagieren Sie, wenn ein Kunde Sie zweimal beleidigt?",
+        "Wie gehen Sie vor, wenn ein Kunde einen starken Dialekt spricht?",
+        "Ein Kunde hat etwas bestellt und das Paket ist verspätet: Was sagen Sie ihm?",
+        "Was tun Sie, wenn ein gelieferter Artikel defekt oder beschädigt ist?"
+      ]
+    },
+    {
+      "cat": "5. Spezielle Fragen für Sales-Projekte",
+      "ar": "أسئلة مشاريع المبيعات والإقناع",
+      "items": [
+        "Ein Kunde möchte Ihr Produkt nicht kaufen und will zur Konkurrenz wechseln. Wie überzeugen Sie ihn doch noch?",
+        "Überzeugen Sie mich davon, diese Flasche Mineralwasser zu kaufen."
+      ]
+    }
+  ],
+  "hr_model_answers": [
+    {
+      "q": "Warum möchten Sie bei uns / im Callcenter arbeiten?",
+      "ar": "ليه عايز تشتغل معانا؟",
+      "a": "Ich arbeite sehr gerne mit Menschen, löse Probleme strukturiert und möchte meine Deutschkenntnisse jeden Tag in einem internationalen Umfeld aktiv anwenden und verbessern."
+    },
+    {
+      "q": "Was machen Sie, wenn ein Kunde Sie beleidigt?",
+      "ar": "لو عميل شتمك أو أهانك؟",
+      "a": "Ich bleibe ruhig und professionell, nehme es nicht persönlich und bitte den Kunden freundlich, sachlich zu bleiben. Wenn sich die Beleidigung wiederholt, beende ich das Gespräch nach den Unternehmensrichtlinien höflich."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Ersatz und Erstattung?",
+      "ar": "الفرق بين Ersatz و Erstattung",
+      "a": "Bei einem Ersatz schicken wir dem Kunden denselben Artikel noch einmal kostenlos neu zu. Bei einer Erstattung erhält der Kunde sein bezahltes Geld zurück."
+    },
+    {
+      "q": "Wie gehen Sie mit Stress um?",
+      "ar": "بتتعامل إزاي مع الضغط؟",
+      "a": "Ich atme kurz durch, priorisiere die wichtigsten Aufgaben, bleibe ruhig und konzentriere mich Schritt für Schritt auf die Lösung statt auf den Stress."
+    },
+    {
+      "q": "Wie gehen Sie mit einem starken Dialekt um?",
+      "ar": "لو العميل بيتكلم لهجة صعبة؟",
+      "a": "Ich bleibe freundlich, höre sehr aufmerksam zu und bitte den Kunden höflich, etwas langsamer zu sprechen oder den wichtigsten Punkt kurz zu wiederholen."
+    }
+  ],
+  "b1_topics": [
+    {
+      "n": 1,
+      "de": "Freundschaft",
+      "ar": "الصداقة",
+      "prompts": [
+        "Was bedeutet echte Freundschaft für Sie?",
+        "Welche Eigenschaften sollte ein guter Freund haben?",
+        "Wie pflegen Sie Freundschaften trotz wenig Zeit?"
+      ],
+      "vocab": [
+        "vertrauen",
+        "unterstützen",
+        "sich auf jemanden verlassen",
+        "gemeinsame Interessen"
+      ]
+    },
+    {
+      "n": 2,
+      "de": "Beruf und Arbeit",
+      "ar": "المهنة والعمل",
+      "prompts": [
+        "Was macht einen guten Job für Sie aus?",
+        "Homeoffice oder Büro: Was bevorzugen Sie?",
+        "Welche Rolle spielt das Gehalt im Vergleich zum Arbeitsklima?"
+      ],
+      "vocab": [
+        "die Arbeitszeit",
+        "das Arbeitsklima",
+        "die Verantwortung",
+        "der Kollege"
+      ]
+    },
+    {
+      "n": 3,
+      "de": "Wohnen",
+      "ar": "السكن",
+      "prompts": [
+        "Wohnen Sie lieber in der Stadt oder auf dem Land?",
+        "Wie sieht Ihre Traumwohnung aus?",
+        "Was sind Vor- und Nachteile einer WG?"
+      ],
+      "vocab": [
+        "die Miete",
+        "die Nachbarschaft",
+        "ruhig / laut",
+        "zentral gelegen"
+      ]
+    },
+    {
+      "n": 4,
+      "de": "Kundenservice",
+      "ar": "خدمة العملاء",
+      "prompts": [
+        "Was macht einen guten Kundenservice aus?",
+        "Haben Sie schon einmal schlechte Erfahrungen gemacht?",
+        "Wie sollte man mit Beschwerden umgehen?"
+      ],
+      "vocab": [
+        "die Reklamation",
+        "die Geduld",
+        "freundlich bleiben",
+        "eine Lösung finden"
+      ]
+    },
+    {
+      "n": 5,
+      "de": "Zukunft",
+      "ar": "المستقبل",
+      "prompts": [
+        "Wie stellen Sie sich Ihr Leben in fünf Jahren vor?",
+        "Welche beruflichen Ziele haben Sie?",
+        "Wie verändert die Technologie unsere Zukunft?"
+      ],
+      "vocab": [
+        "die Perspektive",
+        "planen",
+        "sich weiterentwickeln",
+        "erreichen"
+      ]
+    },
+    {
+      "n": 6,
+      "de": "Einladungen",
+      "ar": "الدعوات والمناسبات",
+      "prompts": [
+        "Wie laden Sie Freunde in Ägypten ein?",
+        "Was bringen Sie als Geschenk mit?",
+        "Was gehört zu einer gelungenen Feier?"
+      ],
+      "vocab": [
+        "einladen",
+        "das Gastgeschenk",
+        "absagen / zusagen",
+        "die Atmosphäre"
+      ]
+    },
+    {
+      "n": 7,
+      "de": "Tiere in der Stadt",
+      "ar": "الحيوانات في المدينة",
+      "prompts": [
+        "Sollten Menschen Haustiere in kleinen Wohnungen halten?",
+        "Welche Vor- und Nachteile haben Haustiere?",
+        "Wie kann man Tieren in der Stadt helfen?"
+      ],
+      "vocab": [
+        "das Haustier",
+        "die Verantwortung",
+        "tierfreundlich",
+        "pflegen"
+      ]
+    },
+    {
+      "n": 8,
+      "de": "Berufsfindung",
+      "ar": "اختيار المسار المهني",
+      "prompts": [
+        "Wie haben Sie Ihren Beruf oder Ihr Studium gewählt?",
+        "Sollte man eher nach Interesse oder nach Gehalt wählen?",
+        "Wie helfen Praktika bei der Entscheidung?"
+      ],
+      "vocab": [
+        "die Entscheidung",
+        "die Leidenschaft",
+        "das Praktikum",
+        "die Qualifikation"
+      ]
+    },
+    {
+      "n": 9,
+      "de": "Gesundheit",
+      "ar": "الصحة",
+      "prompts": [
+        "Was tun Sie täglich für Ihre Gesundheit?",
+        "Wie wichtig sind Schlaf und Ernährung?",
+        "Sport im Verein oder allein: Was ist besser?"
+      ],
+      "vocab": [
+        "sich ernähren",
+        "der Stressabbau",
+        "fit bleiben",
+        "regelmäßig"
+      ]
+    },
+    {
+      "n": 10,
+      "de": "Verpasste Gelegenheiten",
+      "ar": "الفرص الضائعة",
+      "prompts": [
+        "Gab es eine Chance, die Sie nicht genutzt haben?",
+        "Was haben Sie aus solchen Situationen gelernt?",
+        "Wie trifft man mutige Entscheidungen?"
+      ],
+      "vocab": [
+        "bereuen",
+        "die Chance nutzen",
+        "daraus lernen",
+        "beim nächsten Mal"
+      ]
+    },
+    {
+      "n": 11,
+      "de": "Glücksmomente",
+      "ar": "لحظات السعادة",
+      "prompts": [
+        "Was macht Sie im Alltag wirklich glücklich?",
+        "Braucht man viel Geld, um glücklich zu sein?",
+        "Erinnern Sie sich an einen besonderen Moment?"
+      ],
+      "vocab": [
+        "zufrieden sein",
+        "genießen",
+        "die Dankbarkeit",
+        "der Erfolg"
+      ]
+    },
+    {
+      "n": 12,
+      "de": "Feiern im Betrieb",
+      "ar": "الحفلات والفعاليات في الشغل",
+      "prompts": [
+        "Sind Firmenfeiern wichtig für das Team?",
+        "Welche Vorteile haben gemeinsame Events nach der Arbeit?",
+        "Wie sieht eine gute Betriebsfeier aus?"
+      ],
+      "vocab": [
+        "der Teamgeist",
+        "Kontakte knüpfen",
+        "die Stimmung",
+        "zusammenarbeiten"
+      ]
+    },
+    {
+      "n": 13,
+      "de": "Sprache",
+      "ar": "اللغة وتعلمها",
+      "prompts": [
+        "Warum lernen Sie Deutsch?",
+        "Welche Methode hilft Ihnen am meisten beim Sprechen?",
+        "Welche Vorteile bietet Mehrsprachigkeit im Beruf?"
+      ],
+      "vocab": [
+        "die Fremdsprache",
+        "flüssig sprechen",
+        "der Wortschatz",
+        "Fehler machen"
+      ]
+    },
+    {
+      "n": 14,
+      "de": "Weiterbildung",
+      "ar": "التطوير والتدريب المستمر",
+      "prompts": [
+        "Warum ist lebenslanges Lernen heute so wichtig?",
+        "Online-Kurs oder Präsenzkurs: Was ist effektiver?",
+        "Welche Fähigkeit möchten Sie als Nächstes lernen?"
+      ],
+      "vocab": [
+        "die Fortbildung",
+        "die Kompetenz",
+        "erweitern",
+        "die Karriere"
+      ]
+    },
+    {
+      "n": 15,
+      "de": "Bewerbungen",
+      "ar": "التقديم للوظائف والانترفيو",
+      "prompts": [
+        "Wie bereiten Sie sich auf ein Vorstellungsgespräch vor?",
+        "Was ist im Lebenslauf besonders wichtig?",
+        "Wie geht man mit Nervosität beim Interview um?"
+      ],
+      "vocab": [
+        "der Lebenslauf",
+        "überzeugen",
+        "die Stärke / Schwäche",
+        "der erste Eindruck"
+      ]
+    },
+    {
+      "n": 16,
+      "de": "Jugend und Erinnerungen",
+      "ar": "الشباب والذكريات",
+      "prompts": [
+        "Woran erinnern Sie sich aus Ihrer Schulzeit besonders gern?",
+        "Was war früher anders als heute?",
+        "Wie hat Social Media die Jugend verändert?"
+      ],
+      "vocab": [
+        "sich erinnern an",
+        "die Kindheit",
+        "aufwachsen",
+        "damals / heute"
+      ]
+    },
+    {
+      "n": 17,
+      "de": "Biografien und Kunst",
+      "ar": "السير الذاتية والفن",
+      "prompts": [
+        "Welche berühmte Person inspiriert Sie?",
+        "Welche Rolle spielt Kunst oder Musik in Ihrem Leben?",
+        "Lesen Sie lieber Biografien oder Romane?"
+      ],
+      "vocab": [
+        "das Vorbild",
+        "beeindrucken",
+        "kreativ",
+        "die Inspiration"
+      ]
+    },
+    {
+      "n": 18,
+      "de": "Politik und Gesellschaft",
+      "ar": "السياسة والمجتمع",
+      "prompts": [
+        "Warum ist gesellschaftliches Engagement wichtig?",
+        "Wie informieren Sie sich über aktuelle Nachrichten?",
+        "Was bedeutet Respekt in der Gesellschaft?"
+      ],
+      "vocab": [
+        "die Verantwortung",
+        "die Meinung",
+        "diskutieren",
+        "die Gleichberechtigung"
+      ]
+    },
+    {
+      "n": 19,
+      "de": "Tourismus und Landschaft",
+      "ar": "السياحة والطبيعة",
+      "prompts": [
+        "Welches Reiseziel in Ägypten empfehlen Sie Touristen?",
+        "Vor- und Nachteile von Massentourismus?",
+        "Urlaub am Meer oder in den Bergen?"
+      ],
+      "vocab": [
+        "die Sehenswürdigkeit",
+        "nachhaltig",
+        "sich erholen",
+        "die Kultur"
+      ]
+    },
+    {
+      "n": 20,
+      "de": "Regeln und Bergwandern",
+      "ar": "القواعد والأنشطة الخارجية",
+      "prompts": [
+        "Warum sind Regeln in Gruppen wichtig?",
+        "Was sollte man bei einer Wanderung beachten?",
+        "Halten Sie sich immer an Regeln?"
+      ],
+      "vocab": [
+        "die Sicherheit",
+        "beachten",
+        "die Ausrüstung",
+        "die Natur schützen"
+      ]
+    },
+    {
+      "n": 21,
+      "de": "Konzerte und Veranstaltungen",
+      "ar": "الحفلات والفعاليات الثقافية",
+      "prompts": [
+        "Waren Sie schon einmal auf einem Konzert?",
+        "Live-Events oder Streaming zu Hause?",
+        "Warum zahlen Menschen viel Geld für Tickets?"
+      ],
+      "vocab": [
+        "das Erlebnis",
+        "die Bühne",
+        "ausverkauft",
+        "die Begeisterung"
+      ]
+    },
+    {
+      "n": 22,
+      "de": "Geschichte",
+      "ar": "التاريخ",
+      "prompts": [
+        "Welches historische Thema finden Sie besonders interessant?",
+        "Warum sollten wir aus der Geschichte lernen?",
+        "Wie kann man Geschichte für Jugendliche spannend machen?"
+      ],
+      "vocab": [
+        "die Vergangenheit",
+        "die Epoche",
+        "beeinflussen",
+        "das Museum"
+      ]
+    },
+    {
+      "n": 23,
+      "de": "Umwelt und Klima",
+      "ar": "البيئة والمناخ",
+      "prompts": [
+        "Was können wir im Alltag für die Umwelt tun?",
+        "Plastik vermeiden und Recycling: Klappt das bei Ihnen?",
+        "Welche Rolle spielen Unternehmen beim Klimaschutz?"
+      ],
+      "vocab": [
+        "der Klimaschutz",
+        "nachhaltig",
+        "Müll trennen",
+        "Energie sparen"
+      ]
+    },
+    {
+      "n": 24,
+      "de": "Zukunftsvisionen",
+      "ar": "رؤى المستقبل والتكنولوجيا",
+      "prompts": [
+        "Wie wird die Arbeitswelt mit Künstlicher Intelligenz aussehen?",
+        "Welche Chancen und Risiken sehen Sie?",
+        "Was wünschen Sie sich für die nächste Generation?"
+      ],
+      "vocab": [
+        "die künstliche Intelligenz",
+        "automatisieren",
+        "der Fortschritt",
+        "die Herausforderung"
+      ]
+    }
+  ],
+  "youtube_lessons": [
+    {
+      "id": "ep69",
+      "videoId": "wzdEjMz6PUE",
+      "url": "https://www.youtube.com/watch?v=wzdEjMz6PUE",
+      "title": "How to Build Self-Confidence (B1) | Episode 69 | Easy German",
+      "channel": "Learn German Podcast",
+      "duration": "40:16",
+      "ar_title": "إزاي تبني ثقتك في نفسك وإنت بتتكلم ألماني (B1)",
+      "summary": "حلقة بودكاست عملية بين Anna و Lukas عن التغلب على التوتر في العروض التقديمية، والمكالمات، والتحدث بالألماني بدون خوف من الأخطاء.",
+      "vocab": [
+        {
+          "de": "das Selbstvertrauen",
+          "ar": "الثقة بالنفس",
+          "ex": "Selbstvertrauen wächst durch Erfahrungen."
+        },
+        {
+          "de": "an sich zweifeln",
+          "ar": "يشك في نفسه وقدراته",
+          "ex": "Viele Menschen zweifeln an sich, wenn etwas neu ist."
+        },
+        {
+          "de": "sich etwas zutrauen",
+          "ar": "يثق إنه يقدر يحاول ويعمل الحاجة",
+          "ex": "Früher habe ich mir nicht zugetraut, allein zu reisen."
+        },
+        {
+          "de": "über seinen eigenen Schatten springen",
+          "ar": "يتجاوز خوفه ويخطو خطوة جريئة",
+          "ex": "Sie ist über ihren eigenen Schatten gesprungen."
+        },
+        {
+          "de": "Fortschritte machen",
+          "ar": "يحقق تقدماً وتحسناً",
+          "ex": "Auch kleine Schritte zeigen, dass du Fortschritte machst."
+        },
+        {
+          "de": "den Faden verlieren",
+          "ar": "يفقد حبل أفكاره / ينسى كان بيقول إيه",
+          "ex": "Eine kleine Notiz hilft, wenn du den Faden verlierst."
+        }
+      ],
+      "rules": [
+        "[02:20] التعامل مع الخطأ: الخطأ جزء من التعلم، مش معناه إنك فاشل.",
+        "[04:50] الثقة مرتبطة بالموقف: ممكن تكون واثق في مكالمة عميل ومتوتر في عرض تقديمي.",
+        "[08:40] جملة قوية لنفسك: 'Ich habe schon schwierige Dinge gelernt – ich kann auch heute wieder etwas Neues lernen.'",
+        "[14:30] احفظ 2–3 جمل جاهزة فقط للدخول في أي حوار طبيعي بدون حفظ 20 جملة.",
+        "[18:40] الشجاعة تعني إنك تعمل الخطوة رغم التوتر (trotz meiner Angst).",
+        "[30:20] الصوت والتنفس: ابدأ أول جملة أبطأ من المعتاد وخد وقفة قصيرة (Pause).",
+        "[34:10] بعد أي مكالمة أو عرض: اكتب حاجة واحدة نجحت فيها + نقطة واحدة فقط لتحسينها المرة القادمة.",
+        "[36:20] فن الرفض اللبق (Nein sagen): بترفض الاقتراح مش الشخص نفسه."
+      ],
+      "phrases": [
+        {
+          "de": "Ich habe dazu noch eine Frage.",
+          "ar": "عندي سؤال إضافي بخصوص النقطة دي."
+        },
+        {
+          "de": "Das sehe ich auch so. / Ich sehe das ein bisschen anders.",
+          "ar": "وأنا شايف كده برضه / عندي وجهة نظر مختلفة شوية."
+        },
+        {
+          "de": "Ich habe eine ähnliche Erfahrung gemacht.",
+          "ar": "مريت بتجربة مشابهة قبل كده."
+        },
+        {
+          "de": "Gibt es noch etwas, das ich genauer erklären soll?",
+          "ar": "في أي حاجة تانية تحب أوضحها أكتر؟"
+        }
+      ]
+    },
+    {
+      "id": "ep68",
+      "videoId": "0XnLNWsIgFI",
+      "url": "https://www.youtube.com/watch?v=0XnLNWsIgFI",
+      "title": "How to Be a Good Listener (B1) | Episode 68 | Easy German",
+      "channel": "Learn German Podcast",
+      "duration": "43:25",
+      "ar_title": "إزاي تكون مستمع ممتاز (مهم جداً للكول سنتر والـ B1)",
+      "summary": "حلقة بودكاست ممتازة عن الفرق بين (hören) و (zuhören)، والإنصات الفعّال (aktives Zuhören)، والأسئلة المفتوحة، وتصرفك في المكالمات الهاتفية لما ما تفهمش كلمة.",
+      "vocab": [
+        {
+          "de": "die Aufmerksamkeit",
+          "ar": "الانتباه والتركيز",
+          "ex": "Gutes Zuhören beginnt mit voller Aufmerksamkeit."
+        },
+        {
+          "de": "die Geduld",
+          "ar": "الصبر",
+          "ex": "Geduld ist im Kundenservice besonders wichtig."
+        },
+        {
+          "de": "das Verständnis",
+          "ar": "التفهم",
+          "ex": "Manchmal braucht ein Mensch zuerst Verständnis, dann eine Lösung."
+        },
+        {
+          "de": "die Körpersprache",
+          "ar": "لغة الجسد",
+          "ex": "Auch die Körpersprache zeigt Gefühle."
+        },
+        {
+          "de": "das Missverständnis",
+          "ar": "سوء الفهم",
+          "ex": "Nachfragen hilft, Missverständnisse zu vermeiden."
+        },
+        {
+          "de": "ausreden lassen",
+          "ar": "تسيب الشخص يخلص كلامه بدون مقاطعة",
+          "ex": "Lass deinen Gesprächspartner immer ausreden."
+        },
+        {
+          "de": "aktives Zuhören",
+          "ar": "الإنصات الفعّال (إعادة الصياغة بكلماتك)",
+          "ex": "Wiederhole das Wichtigste kurz mit eigenen Worten."
+        },
+        {
+          "de": "Kontakte knüpfen",
+          "ar": "تعمل علاقات ومعارف جديدة",
+          "ex": "Gute Zuhörer können leichter Kontakte knüpfen."
+        }
+      ],
+      "rules": [
+        "[36:30] 1. ادّي المتكلم انتباهك الكامل.",
+        "[36:35] 2. ابعد الموبايل أثناء الكلام المهم.",
+        "[36:40] 3. كن صبوراً وسيب الشخص يخلص كلامه (ausreden lassen).",
+        "[36:45] 4. اسأل أسئلة مفتوحة (wie/was/warum) بتعكس اهتمام حقيقي.",
+        "[36:51] 5. اتفاعل برد مناسب لمحتوى الكلام مش مجرد 'ja'.",
+        "[36:55] 6. متديش نصيحة فوراً قبل ما تفهم المشكلة كاملة.",
+        "[37:00] 7. افهم آراء غيرك حتى لو مش موافق عليها.",
+        "[37:05] 8. خد مشاعر الآخرين بجدية.",
+        "[37:10] 9. اسأل لو في حاجة مش واضحة (nachfragen).",
+        "[37:15] 10. متحولش الكلام لقصتك الشخصية فوراً.",
+        "[37:20] 11. متحكمش على الناس قبل ما تعرف القصة كاملة.",
+        "[37:28] 12. اتدرب بانتظام — الإنصات مهارة بتتطور بالتمرين."
+      ],
+      "phrases": [
+        {
+          "de": "Habe ich Sie/dich richtig verstanden?",
+          "ar": "هل فهمت حضرتك صح؟"
+        },
+        {
+          "de": "Könnten Sie bitte etwas langsamer sprechen?",
+          "ar": "ممكن حضرتك تتكلم أبطأ شوية من فضلك؟"
+        },
+        {
+          "de": "Entschuldigung, was bedeutet dieses Wort?",
+          "ar": "عفواً، الكلمة دي معناها إيه؟"
+        },
+        {
+          "de": "Das verstehe ich wirklich. / Das muss schwierig gewesen sein.",
+          "ar": "متفهم ده جداً / أكيد كان موقف صعب."
+        }
+      ]
+    }
+  ]
+}

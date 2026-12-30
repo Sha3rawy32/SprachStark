@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "de-call-1",
+    "date": "2026-12-25",
+    "level": "B1",
+    "topic": "شحن وتوصيل (DHL / Hermes)",
+    "account": "DHL Paket / Sendungsverfolgung",
+    "ticket": "DHL-48219",
+    "mood": "متضايق ومستعجل",
+    "emoji": "📦",
+    "speakerA": "Agent (Lukas)",
+    "speakerB": "Kunde (Karim)",
+    "titleNl": "Paket als zugestellt markiert, aber nicht erhalten",
+    "titleEg": "طرد متسجل إنه اتسلّم بس العميل مستلمش حاجة",
+    "tip": "في مكالمات الشحن بالألماني ابدأ بالتحقق من الاسم والرمز البريدي (Postleitzahl)، وطابق ملاحظة المندوب مع وصف بيت العميل.",
+    "sentences": [
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Lukas)",
+        "nl": "Guten Tag, DHL Kundenservice, mein Name ist Lukas. Wie kann ich Ihnen helfen?",
+        "eg": "مساء الخير، خدمة عملاء DHL، معاك لوكاس. أقدر أساعد حضرتك إزاي؟",
+        "phonetic": "جوتن تاج، دي إتش إل كوندن زيرفيس...",
+        "note": "التحية الرسمية الاحترافية بالألماني دايماً بـ Sie."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Karim)",
+        "nl": "Hallo! In der Sendungsverfolgung steht, mein Paket wurde um halb drei zugestellt, aber ich war die ganze Zeit zu Hause.",
+        "eg": "أهلاً! في التتبع مكتوب إن الطرد اتسلّم الساعة اتنين ونص، بس أنا كنت في البيت طول الوقت.",
+        "phonetic": "هالو! إن دير زيندونجس فيرفولجونج...",
+        "note": "half drei = نص ساعة قبل التالتة = 2:30 (14:30)!"
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Lukas)",
+        "nl": "Das ist natürlich sehr ärgerlich, Herr... darf ich kurz Ihre Sendungsnummer und Postleitzahl haben?",
+        "eg": "ده طبعاً حاجة تضايق جداً، أستاذ... ممكن بس رقم الشحنة والرمز البريدي؟",
+        "phonetic": "داس إيست ناتورليش زير إرجيرليش...",
+        "note": "اعتراف سريع بالانزعاج + طلب التحقق فوراً."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Karim)",
+        "nl": "Ja, die Nummer ist JJ140299 und die Postleitzahl ist 10115 in Berlin.",
+        "eg": "أيوه، الرقم JJ140299 والرمز البريدي 10115 في برلين.",
+        "phonetic": "يا، دي نومر إيست...",
+        "note": "تحديد البيانات بوضوح بيختصر وقت التحقق."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Lukas)",
+        "nl": "Vielen Dank für die Verifizierung. Ich sehe hier einen Vermerk: 'Abgelegt unter der Überdachung'.",
+        "eg": "شكراً لحضرتك على التأكيد. شايف هنا ملاحظة: 'اتساب تحت التندة'.",
+        "phonetic": "فيلن دانك فور دي فيريفيتسيرونج...",
+        "note": "كلمة der Vermerk = ملاحظة مسجلة من المندوب."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Karim)",
+        "nl": "Unter einer Überdachung? Das kann gar nicht sein! Ich wohne im dritten Stock ohne Überdachung.",
+        "eg": "تحت تندة؟ ده مستحيل! أنا ساكن في الدور التالت ومفيش تندة أصلاً.",
+        "phonetic": "أونتر أينر أوبر داخونج؟...",
+        "note": "تفصيلة مفتاحية لكشف خطأ العنوان."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Lukas)",
+        "nl": "Ah, das ist ein wichtiger Hinweis! Gibt es vielleicht ein Nachbarhaus mit ähnlicher Hausnummer?",
+        "eg": "آه، دي ملحوظة مهمة جداً! ممكن يكون في بيت جيران برقـم شبيه؟",
+        "phonetic": "آه، داس إيست أين فيشتيجر هينفايس...",
+        "note": "ربط الملاحظة بالواقع مهارة QA أساسية."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Karim)",
+        "nl": "Warten Sie... stimmt, zwei Häuser weiter gibt es ein braunes Tor mit Überdachung!",
+        "eg": "استنى... فعلاً، بعد بيتين فيه بوابة بني وتندة!",
+        "phonetic": "فارتن زي... شتيمت...",
+        "note": "تحول اللحظة لما المعلومة بتوصل."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Lukas)",
+        "nl": "Perfekt, ich eröffne sofort eine Nachforschung bei dem zuständigen Depot. In der Regel dauert das drei Werktage.",
+        "eg": "ممتاز، هفتحلك تحقيق فوراً في المستودع المسؤول. عادةً ده بياخد تلات أيام عمل.",
+        "phonetic": "بيرفكت، إيش إر أوفني زوفورت...",
+        "note": "إعطاء إطار زمني محدد (drei Werktage) يطمن العميل."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Karim)",
+        "nl": "Drei Werktage? Das ist aber das Geburtstagsgeschenk für meine Tochter am Freitag!",
+        "eg": "تلات أيام عمل؟ بس دي هدية عيد ميلاد بنتي يوم الجمعة!",
+        "phonetic": "دراي فيرك تاجه؟...",
+        "note": "العميل ضغوطه عاطفية ومحتاج تعاطف."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Lukas)",
+        "nl": "Oh, herzlichen Glückwunsch schon einmal! Ich verstehe, dass es eilig ist, und markiere das Ticket als dringend.",
+        "eg": "أوه، ألف مبروك مقدماً! فاهم إن الموضوع مستعجل، وهعلّم التذكرة كعاجلة.",
+        "phonetic": "أوه، هيرتسليشن جلوك فونش...",
+        "note": "لفتة تعاطف إنسانية طبيعية بتهدّي المكالمة."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Karim)",
+        "nl": "Danke, das wäre wirklich toll. Was passiert, wenn das Paket nicht mehr auftaucht?",
+        "eg": "شكراً، ده هيبقى كويس أوي. إيه اللي هيحصل لو الطرد مظهرش؟",
+        "phonetic": "دانكي، داس فيري فيركليش تول...",
+        "note": "auftauchen = يظهر بعد ما كان مفقود."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Lukas)",
+        "nl": "Dann stellen wir Ihnen eine Verlustbescheinigung aus, und der Online-Shop schickt Ersatz oder erstattet den Betrag.",
+        "eg": "ساعتها هنطلع لحضرتك إقرار فقد، والمتجر الإلكتروني هيبعت بديل أو يرجعلك المبلغ.",
+        "phonetic": "دان شتيلن فير إينن...",
+        "note": "سياسة الشحن القياسية: Verlustbescheinigung."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Karim)",
+        "nl": "Gut zu wissen. Bekomme ich eine Bestätigung per E-Mail?",
+        "eg": "كويس إني عرفت. هيوصلي تأكيد على الإيميل؟",
+        "phonetic": "جوت تسو فيسن...",
+        "note": "تأكيد مكتوب بيحفظ حق العميل."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Lukas)",
+        "nl": "Selbstverständlich, ich sende Ihnen die Fallnummer jetzt sofort an Ihre hinterlegte E-Mail-Adresse.",
+        "eg": "بكل تأكيد، هبعت لحضرتك رقم الملف حالاً على الإيميل المسجل عندنا.",
+        "phonetic": "زيلبست فيرشتيندليش...",
+        "note": "die Fallnummer = رقم الحالة/التذكرة."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Karim)",
+        "nl": "Alles klar, ich schaue sicherheitshalber auch kurz beim Nachbarn vorbei.",
+        "eg": "تمام، وأنا احتياطي هعدّي أبص عند الجار برضه.",
+        "phonetic": "آلس كلار...",
+        "note": "sicherheitshalber = احتياطياً."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Lukas)",
+        "nl": "Das ist eine sehr gute Idee. Haben Sie sonst noch eine Frage, Herr Karim?",
+        "eg": "فكرة ممتازة جداً. عند حضرتك أي سؤال تاني يا أستاذ كريم؟",
+        "phonetic": "داس إيست أين زير جوته إيدي...",
+        "note": "سؤال ختام احترافي."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Karim)",
+        "nl": "Nein, vielen Dank für die schnelle Hilfe! Schönen Tag noch.",
+        "eg": "لأ، شكراً جداً على المساعدة السريعة! يومك سعيد.",
+        "phonetic": "ناين، فيلن دانك...",
+        "note": "إنهاء ودي بعد تهدئة ناجحة."
+      }
+    ],
+    "vocab": [
+      {
+        "word": "die Sendungsverfolgung",
+        "article": "die",
+        "eg": "تتبع الشحنة",
+        "phonetic": "دي زيندونجس فيرفولجونج",
+        "ex": "In der Sendungsverfolgung steht 'zugestellt'."
+      },
+      {
+        "word": "die Postleitzahl",
+        "article": "die",
+        "eg": "الرمز البريدي",
+        "phonetic": "دي بوست لايت تسال",
+        "ex": "Darf ich kurz Ihre Postleitzahl haben?"
+      },
+      {
+        "word": "der Vermerk",
+        "article": "der",
+        "eg": "ملاحظة مسجلة",
+        "phonetic": "دير فيرميرك",
+        "ex": "Ich sehe hier einen Vermerk vom Fahrer."
+      },
+      {
+        "word": "die Überdachung",
+        "article": "die",
+        "eg": "تندة / مظلة",
+        "phonetic": "دي أوبر داخونج",
+        "ex": "Das Paket liegt unter der Überdachung."
+      },
+      {
+        "word": "die Nachforschung",
+        "article": "die",
+        "eg": "تحقيق في فقد شحنة",
+        "phonetic": "دي ناخ فورشونج",
+        "ex": "Ich eröffne sofort eine Nachforschung."
+      },
+      {
+        "word": "der Werktag",
+        "article": "der",
+        "eg": "يوم عمل",
+        "phonetic": "دير فيرك تاج",
+        "ex": "Das dauert in der Regel drei Werktage."
+      },
+      {
+        "word": "auftauchen",
+        "article": "",
+        "eg": "يظهر / يتعثر عليه",
+        "phonetic": "أوف تاوخن",
+        "ex": "Was passiert, wenn es nicht auftaucht?"
+      },
+      {
+        "word": "die Verlustbescheinigung",
+        "article": "die",
+        "eg": "إقرار فقد",
+        "phonetic": "دي فيرلوست بيشايني جونج",
+        "ex": "Wir senden Ihnen eine Verlustbescheinigung."
+      },
+      {
+        "word": "die Fallnummer",
+        "article": "die",
+        "eg": "رقم التذكرة",
+        "phonetic": "دي فال نومر",
+        "ex": "Ihre Fallnummer schicke ich per E-Mail."
+      },
+      {
+        "word": "sicherheitshalber",
+        "article": "",
+        "eg": "احتياطياً",
+        "phonetic": "زيشر هايتس هالبر",
+        "ex": "Ich frage sicherheitshalber beim Nachbarn."
+      }
+    ],
+    "quiz": [
+      {
+        "category": "🔍 كشف سبب المشكلة",
+        "qNl": "Welcher Hinweis ließ Lukas erkennen, dass der Fahrer wahrscheinlich am falschen Haus war?",
+        "q": "إيه الدليل اللي خلا لوكاس يستنتج إن المندوب غلط في البيت؟",
+        "qEg": "إيه الدليل اللي خلا لوكاس يستنتج إن المندوب غلط في البيت؟",
+        "options": [
+          "Der Kunde war im Urlaub",
+          "Der Fahrer notierte 'unter der Überdachung', obwohl der Kunde im dritten Stock ohne Überdachung wohnt",
+          "Die E-Mail-Adresse fehlte",
+          "Der Online-Shop war geschlossen"
+        ],
+        "optionsEg": [
+          "العميل كان مسافر",
+          "المندوب كتب 'تحت التندة' والعميل ساكن في الدور التالت بدون تندة",
+          "الإيميل كان ناقص",
+          "المتجر كان مقفول"
+        ],
+        "correct": 1,
+        "explainNl": "Die Beschreibung im Zustellvermerk passte nicht zum Haus des Kunden, sondern zum Nachbarhaus.",
+        "explain": "مطابقة الملاحظة مع وصف بيت العميل كشفت الغلطة فوراً."
+      },
+      {
+        "category": "🧠 استنتاج منطقي",
+        "qNl": "Der Kunde sagt, das Paket sei um 'halb drei' zugestellt worden. Welche Uhrzeit ist das?",
+        "q": "العميل قال إن الطرد اتسلّم الساعة 'halb drei'، ده يعني الساعة كام؟",
+        "qEg": "العميل قال إن الطرد اتسلّم الساعة 'halb drei'، ده يعني الساعة كام؟",
+        "options": [
+          "15:30 Uhr",
+          "14:30 Uhr",
+          "13:30 Uhr",
+          "12:30 Uhr"
+        ],
+        "optionsEg": [
+          "3:30 العصر",
+          "2:30 الضهر",
+          "1:30 الضهر",
+          "12:30 الضهر"
+        ],
+        "correct": 1,
+        "explainNl": "Im Deutschen bedeutet 'half/halb drei' eine halbe Stunde vor drei, also 14:30 Uhr.",
+        "explain": "قاعدة ذهبية في الألماني: halb drei = نص ساعة قبل التالتة = 2:30."
+      },
+      {
+        "category": "🎯 إجراءات خدمة العملاء",
+        "qNl": "Wer schickt Ersatz oder erstattet den Betrag, falls das Paket nicht wieder auftaucht?",
+        "q": "مين هيبعت بديل أو يرجع الفلوس لو الطرد مظهرش؟",
+        "qEg": "مين هيبعت بديل أو يرجع الفلوس لو الطرد مظهرش؟",
+        "options": [
+          "Der Fahrer privat",
+          "Das Depot ohne Dokumente",
+          "Der Online-Shop nach Erhalt der Verlustbescheinigung",
+          "Die Nachbarn"
+        ],
+        "optionsEg": [
+          "المندوب شخصياً",
+          "المستودع بدون ورق",
+          "المتجر الإلكتروني بعد إقرار الفقد",
+          "الجيران"
+        ],
+        "correct": 2,
+        "explainNl": "Nach einer Verlustbescheinigung regelt der Online-Shop den Ersatz oder die Rückerstattung.",
+        "explain": "دي السياسة الرسمية في DHL: إقرار فقد → تعويض من المتجر."
+      },
+      {
+        "category": "🎭 تحليل النبرة والتعاطف",
+        "qNl": "Warum sagte Lukas mitten im Gespräch 'Oh, herzlichen Glückwunsch schon einmal!'?",
+        "q": "ليه لوكاس قال 'ألف مبروك مقدماً' في نص المكالمة؟",
+        "qEg": "ليه لوكاس قال 'ألف مبروك مقدماً' في نص المكالمة؟",
+        "options": [
+          "Um das Thema zu wechseln",
+          "Um echte Empathie für den Geburtstag der Tochter zu zeigen",
+          "Um einen Rabatt anzubieten",
+          "Um das Gespräch zu beenden"
+        ],
+        "optionsEg": [
+          "عشان يغير الموضوع",
+          "عشان يظهر تعاطف إنساني لعيد ميلاد بنت العميل",
+          "عشان يعرض خصم",
+          "عشان يقفل المكالمة"
+        ],
+        "correct": 1,
+        "explainNl": "Kurze menschliche Empathie senkt die Anspannung und erhöht die Gesprächsqualität.",
+        "explain": "التعاطف السريع من أهم علامات الجودة (QA) في خدمة العملاء."
+      },
+      {
+        "category": "⚖️ فهم المفردات",
+        "qNl": "Was bedeutet das Verb 'auftauchen' im Zusammenhang mit dem vermissten Paket?",
+        "q": "معنى فعل 'auftauchen' في سياق الطرد المفقود إيه؟",
+        "qEg": "معنى فعل 'auftauchen' في سياق الطرد المفقود إيه؟",
+        "options": [
+          "Nass werden",
+          "Wieder gefunden werden / zum Vorschein kommen",
+          "Teurer werden",
+          "Storniert werden"
+        ],
+        "optionsEg": [
+          "يتبلّ ميه",
+          "يظهر ويتعثر عليه تاني",
+          "يغلى سعره",
+          "يتلغي"
+        ],
+        "correct": 1,
+        "explainNl": "'Auftauchen' bedeutet hier, dass das vermisste Paket doch noch wiedergefunden wird.",
+        "explain": "عاش! بتستخدم كتير بمعنى يبان بعد اختفاء."
+      }
+    ]
+  },
+  {
+    "id": "de-call-2",
+    "date": "2026-12-25",
+    "level": "B1",
+    "topic": "متاجر إلكترونية وضمان (Amazon.de / Zalando)",
+    "account": "Amazon.de / Rückgabe & Garantie",
+    "ticket": "AMZ-73105",
+    "mood": "هادي بس محبط",
+    "emoji": "🎧",
+    "speakerA": "Agent (Hannah)",
+    "speakerB": "Kunde (Youssef)",
+    "titleNl": "Defekte Kopfhörer – sofortiger Austausch auf Garantie",
+    "titleEg": "سماعة باظت بعد شهرين – استبدال فوري في الضمان",
+    "tip": "قبل ما توافق على استبدال RMA في أمازون، اعمل تشخيص سريع (Zurücksetzen) واتأكد إن مفيش ضرر مادي.",
+    "sentences": [
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Hannah)",
+        "nl": "Herzlich willkommen bei Amazon, Sie sprechen mit Hannah. Wie darf ich Ihnen weiterhelfen?",
+        "eg": "أهلاً بحضرتك في أمازون، معاك هانا. أساعدك إزاي؟",
+        "phonetic": "هيرتسليش فيلكومن باي أمازون...",
+        "note": "تحية ودودة واضحة."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Youssef)",
+        "nl": "Guten Tag! Ich habe vor zwei Monaten kabellose Kopfhörer bestellt, aber seit gestern funktioniert die linke Seite nicht mehr.",
+        "eg": "مساء الخير! اشتريت سماعة لاسلكية من شهرين، بس من إمبارح الفردة الشمال مش شغالة.",
+        "phonetic": "جوتن تاج! إيش هابه فور تسفاي...",
+        "note": "kabellos = لاسلكي."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Hannah)",
+        "nl": "Das tut mir sehr leid zu hören! Ich schaue sofort nach Ihrer Bestellung. Haben Sie Ihre Bestellnummer parat?",
+        "eg": "أسف جداً أسمع ده! هبص حالاً على أوردرك. معاك رقم الطلب؟",
+        "phonetic": "داس توت مير زير لايد...",
+        "note": "تعاطف + طلب رقم الطلب."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Youssef)",
+        "nl": "Ja, sie lautet 302-8841209. Ich habe sie schon voll aufgeladen.",
+        "eg": "أيوه، الرقم 302-8841209. وشحنتها بالكامل فعلاً.",
+        "phonetic": "يا، زي لاوتت...",
+        "note": "lautet = يكون/رقمه كذا."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Hannah)",
+        "nl": "Super, vielen Dank. Haben Sie schon einmal versucht, die Kopfhörer auf die Werkseinstellungen zurückzusetzen?",
+        "eg": "ممتاز، شكراً. جربت قبل كده تعمل ضبط مصنع للسماعة؟",
+        "phonetic": "زوبر، فيلن دانك...",
+        "note": "die Werkseinstellungen = إعدادات المصنع."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Youssef)",
+        "nl": "Ja, das habe ich zweimal gemacht und auch neu mit dem Handy gekoppelt – leider ohne Erfolg.",
+        "eg": "أيوه، عملتها مرتين وربطتها تاني بالموبايل — للأسف من غير نتيجة.",
+        "phonetic": "يا، داس هابه إيش...",
+        "note": "koppeln = يقترن بالبلوتوث."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Hannah)",
+        "nl": "Alles klar. Gibt es äußerliche Schäden oder ist das Gerät heruntergefallen?",
+        "eg": "تمام. هل في أي كسر خارجي أو الجهاز وقع منك؟",
+        "phonetic": "آلس كلار. جيبت إس أويسرليشه...",
+        "note": "شرط أساسي للضمان: بدون ضرر مادي."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Youssef)",
+        "nl": "Nein, überhaupt nicht. Sie liegen immer in ihrer Hülle auf meinem Schreibtisch.",
+        "eg": "لأ، خالص. دايماً في علبتها على مكتبي.",
+        "phonetic": "ناين، أوبر هاوبت نيشت...",
+        "note": "إجابة واضحة بتثبت إنه عطل مصنع."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Hannah)",
+        "nl": "Wunderbar. Da die Kopfhörer erst zwei Monate alt sind, biete ich Ihnen direkt einen kostenlosen Austausch an.",
+        "eg": "هايل. بما إن السماعة عمرها شهرين بس، هعرض عليك استبدال مجاني فوراً.",
+        "phonetic": "فوندر بار...",
+        "note": "der Austausch = الاستبدال."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Youssef)",
+        "nl": "Wirklich? Muss ich sie nicht wochenlang zur Reparatur einschicken?",
+        "eg": "بجد؟ مش لازم أبعتها الصيانة بالأسابيع؟",
+        "phonetic": "فيركليش؟ موس إيش زي نيشت...",
+        "note": "سؤال متوقع من العميل."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Hannah)",
+        "nl": "Nein, in diesem klaren Garantiefall schicken wir das Ersatzgerät sofort los, sobald Sie das alte bei der Post abgeben.",
+        "eg": "لأ، في حالة الضمان الواضحة دي بنبعت البديل فوراً أول ما تسلم القديمة في البريد.",
+        "phonetic": "ناين، إن ديزم كلارن...",
+        "note": "das Ersatzgerät = الجهاز البديل."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Youssef)",
+        "nl": "Brauche ich dafür noch den Originalkarton? Den habe ich leider schon weggeworfen.",
+        "eg": "لازم العلبة الأصلية؟ أنا رميتها للأسف.",
+        "phonetic": "براوخه إيش دافور...",
+        "note": "wegwerfen = يرمي."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Hannah)",
+        "nl": "Kein Problem, der Originalkarton ist nicht zwingend nötig. Die Kopfhörer und das Ladekabel reichen völlig aus.",
+        "eg": "ولا يهمك، العلبة الأصلية مش إجبارية. السماعة وكابل الشحن كفاية جداً.",
+        "phonetic": "كاين بروبليم...",
+        "note": "zwingend nötig = ضروري جداً/إجباري."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Youssef)",
+        "nl": "Das ist echt erleichternd, ich kann sie für meine Arbeit eigentlich nicht lange missen.",
+        "eg": "ده بيريّح جداً، مش بقدر أستغنى عنها كتير عشان شغلي.",
+        "phonetic": "داس إيست إشت إرلايشترند...",
+        "note": "missen = يستغنى عن."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Hannah)",
+        "nl": "Das verstehe ich gut! Ich habe Ihnen gerade das kostenlose Rücksendeetikett per E-Mail zugeschickt.",
+        "eg": "فاهم ده كويس! بعتلك حالاً بوليصة الإرجاع المجانية على الإيميل.",
+        "phonetic": "داس فيرشتيهي إيش جوت...",
+        "note": "das Rücksendeetikett = ليبل الإرجاع."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Youssef)",
+        "nl": "Vielen Dank, die Mail ist schon da! Muss ich das Etikett ausdrucken?",
+        "eg": "شكراً جداً، الإيميل وصل فعلاً! لازم أطبعه؟",
+        "phonetic": "فيلن دانك...",
+        "note": "ausdrucken = يطبع."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Hannah)",
+        "nl": "Nein, Sie können einfach den QR-Code auf dem Handy in der Filiale vorzeigen.",
+        "eg": "لأ، تقدر توريهم الـ QR-Code على الموبايل في الفرع بس.",
+        "phonetic": "ناين، زي كونن أينفاخ...",
+        "note": "QR-Code أسهل للعميل."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Youssef)",
+        "nl": "Perfekter Service! Herzlichen Dank, Hannah.",
+        "eg": "خدمة ممتازة! شكراً جداً يا هانا.",
+        "phonetic": "بيرفكتر زيرفيس...",
+        "note": "رضا كامل من العميل."
+      }
+    ],
+    "vocab": [
+      {
+        "word": "kabellos",
+        "article": "",
+        "eg": "لاسلكي",
+        "phonetic": "كابل لوس",
+        "ex": "Kabellose Kopfhörer."
+      },
+      {
+        "word": "die Werkseinstellungen",
+        "article": "die",
+        "eg": "إعدادات المصنع",
+        "phonetic": "دي فيركس آين شتيلونجن",
+        "ex": "Auf Werkseinstellungen zurücksetzen."
+      },
+      {
+        "word": "koppeln",
+        "article": "",
+        "eg": "يقترن (بلوتوث)",
+        "phonetic": "كوبلن",
+        "ex": "Neu mit dem Handy koppeln."
+      },
+      {
+        "word": "der Austausch",
+        "article": "der",
+        "eg": "الاستبدال",
+        "phonetic": "دير أوستاوش",
+        "ex": "Ein kostenloser Austausch."
+      },
+      {
+        "word": "das Ersatzgerät",
+        "article": "das",
+        "eg": "الجهاز البديل",
+        "phonetic": "داس إرزاتس جيرايت",
+        "ex": "Das Ersatzgerät wird sofort verschickt."
+      },
+      {
+        "word": "der Originalkarton",
+        "article": "der",
+        "eg": "العلبة الأصلية",
+        "phonetic": "دير أوريجينال كارتون",
+        "ex": "Der Originalkarton ist nicht nötig."
+      },
+      {
+        "word": "das Rücksendeetikett",
+        "article": "das",
+        "eg": "ليبل الإرجاع",
+        "phonetic": "داس روك زيندي إتيكت",
+        "ex": "Ich sende Ihnen das Rücksendeetikett."
+      },
+      {
+        "word": "ausdrucken",
+        "article": "",
+        "eg": "يطبع",
+        "phonetic": "أوس دروكن",
+        "ex": "Sie müssen den Code nicht ausdrucken."
+      },
+      {
+        "word": "erleichternd",
+        "article": "",
+        "eg": "مُريح للنفس",
+        "phonetic": "إرلايشترند",
+        "ex": "Das ist echt erleichternd."
+      },
+      {
+        "word": "missen",
+        "article": "",
+        "eg": "يستغنى عن",
+        "phonetic": "ميسن",
+        "ex": "Ich kann sie nicht lange missen."
+      }
+    ],
+    "quiz": [
+      {
+        "category": "🧠 استنتاج منطقي",
+        "qNl": "Warum genehmigte Hannah einen sofortigen Austausch ohne Einsendung zur Reparatur?",
+        "q": "ليه هانا وافقت على الاستبدال الفوري من غير صيانة طويلة؟",
+        "qEg": "ليه هانا وافقت على الاستبدال الفوري من غير صيانة طويلة؟",
+        "options": [
+          "Weil sie den Kunden kennt",
+          "Weil das Gerät erst zwei Monate alt ist und keine äußeren Schäden hat",
+          "Weil die Kopfhörer sehr billig waren",
+          "Weil die Garantie abgelaufen war"
+        ],
+        "optionsEg": [
+          "لإنها تعرف العميل",
+          "لإن الجهاز عمره شهرين بس ومفيش ضرر خارجي",
+          "لإن السماعة رخيصة",
+          "لإن الضمان خلص"
+        ],
+        "correct": 1,
+        "explainNl": "Zwei klare Gründe: unter zwei Monate alt und kein physischer Schaden.",
+        "explain": "شرطين واضحين: جديدة (شهرين) وبدون كسر."
+      },
+      {
+        "category": "🔍 خطوات التشخيص",
+        "qNl": "Welchen technischen Schritt fragte Hannah zuerst ab?",
+        "q": "إيه أول خطوة فنية سألت عليها هانا؟",
+        "qEg": "إيه أول خطوة فنية سألت عليها هانا؟",
+        "options": [
+          "Mit Wasser reinigen",
+          "Auf Werkseinstellungen zurücksetzen und neu koppeln",
+          "Ein neues Kabel kaufen",
+          "Den Akku tauschen"
+        ],
+        "optionsEg": [
+          "تنظيف بمية",
+          "إعادة ضبط مصنع وإعادة الربط",
+          "شراء كابل جديد",
+          "تغيير بطارية"
+        ],
+        "correct": 1,
+        "explainNl": "Zurücksetzen und Neukoppeln sind die wichtigsten Basischecks vor dem RMA-Austausch.",
+        "explain": "تشخيص أساسي قبل قبول الضمان."
+      },
+      {
+        "category": "🎯 سياسة الإرجاع",
+        "qNl": "Was muss der Kunde im Rücksendepaket mitschicken?",
+        "q": "العميل لازم يحط إيه جوه الطرد؟",
+        "qEg": "العميل لازم يحط إيه جوه الطرد؟",
+        "options": [
+          "Nur den Originalkarton",
+          "Kopfhörer und Ladekabel; der Originalkarton ist nicht zwingend nötig",
+          "Nur die Rechnung",
+          "Den Personalausweis"
+        ],
+        "optionsEg": [
+          "العلبة الأصلية بس",
+          "السماعة وكابل الشحن، والعلبة مش إجبارية",
+          "الفاتورة بس",
+          "البطاقة الشخصية"
+        ],
+        "correct": 1,
+        "explainNl": "Hannah bestätigte, dass der Originalkarton nicht zwingend erforderlich ist.",
+        "explain": "العلبة الأصلية غير إجبارية."
+      },
+      {
+        "category": "🎭 تحليل الخطوات",
+        "qNl": "Wie kann der Kunde das Rücksendeetikett in der Postfiliale nutzen?",
+        "q": "إزاي العميل هيستخدم ليبل الإرجاع في الفرع؟",
+        "qEg": "إزاي العميل هيستخدم ليبل الإرجاع في الفرع؟",
+        "options": [
+          "Er muss es farbig ausdrucken",
+          "Er zeigt einfach den QR-Code auf dem Handy vor",
+          "Er schreibt es per Hand ab",
+          "Er bezahlt bar am Schalter"
+        ],
+        "optionsEg": [
+          "يطبعه ألوان",
+          "يوريهم الـ QR-Code على الموبايل بس",
+          "يكتبه بإيده",
+          "يدفع كاش"
+        ],
+        "correct": 1,
+        "explainNl": "Ein QR-Code auf dem Smartphone reicht in der Filiale völlig aus.",
+        "explain": "QR-Code أسرع وأسهل بدون طابعة."
+      },
+      {
+        "category": "⚖️ فهم المعنى",
+        "qNl": "Was bedeutet 'ich kann sie nicht lange missen'?",
+        "q": "معنى 'ich kann sie nicht lange missen' إيه؟",
+        "qEg": "معنى 'ich kann sie nicht lange missen' إيه؟",
+        "options": [
+          "Ich vermisse sie emotional",
+          "Ich kann im Alltag nicht lange ohne sie auskommen",
+          "Ich habe den Zug verpasst",
+          "Ich finde sie hässlich"
+        ],
+        "optionsEg": [
+          "وحشاني عاطفياً",
+          "مش بقدر أستغنى عنها كتير",
+          "فاتني القطر",
+          "مش عاجباني"
+        ],
+        "correct": 1,
+        "explainNl": "'Etwas nicht missen können' bedeutet, man braucht es dringend und kann nicht darauf verzichten.",
+        "explain": "تعبير شائع جداً بمعنى مش هقدر أقعد من غيرها."
+      }
+    ]
+  },
+  {
+    "id": "de-call-3",
+    "date": "2026-12-25",
+    "level": "B2",
+    "topic": "اتصالات وإنترنت (Telekom / Vodafone)",
+    "account": "Telekom / Internet & Störung",
+    "ticket": "TEL-90542",
+    "mood": "مضغوط وشغله واقف",
+    "emoji": "📶",
+    "speakerA": "Agent (Jonas)",
+    "speakerB": "Kunde (Mina)",
+    "titleNl": "Internetausfall vor wichtiger Präsentation – Notfallpaket",
+    "titleEg": "انقطاع نت قبل برزنتيشن مهمة – تفعيل باقة طوارئ 50 جيجا",
+    "tip": "لما العطل يكون عام (Großstörung) بره إيدك، قدّم بديل عملي فوري زي باقة داتا طوارئ (Datenvolumen) عشان تهدّي العميل.",
+    "sentences": [
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Jonas)",
+        "nl": "Telekom Störungshotline, Jonas am Apparat. Was kann ich für Sie tun?",
+        "eg": "خط أعطال تيليكوم، معاك يوناس. أقدر أساعدك في إيه؟",
+        "phonetic": "تيليكوم شتورونجس هوتلاين...",
+        "note": "am Apparat = على الخط."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Mina)",
+        "nl": "Endlich erreiche ich jemanden! Mein WLAN ist seit heute Morgen tot und um zwei habe ich eine wichtige Kundenpräsentation!",
+        "eg": "أخيراً حد رد! الواي فاي فاصل من الصبح وعندي برزنتيشن مهمة مع عميل الساعة اتنين!",
+        "phonetic": "إندليش إرايشي إيش...",
+        "note": "العميل تحت ضغط شغل شديد."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Jonas)",
+        "nl": "Das ist natürlich genau der falsche Zeitpunkt, ich verstehe Ihren Stress total. Ich prüfe Ihre Leitung sofort.",
+        "eg": "طبعاً ده أسوأ وقت ممكن، فاهم ضغطك تماماً. هفحص الخط حالاً.",
+        "phonetic": "داس إيست ناتورليش...",
+        "note": "تهدئة سريعة بدون وعود فارغة."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Mina)",
+        "nl": "Danke! Bitte sagen Sie mir, dass ich nur den Router neu starten muss.",
+        "eg": "شكراً! قولي أرجوك إني محتاج أرستر الراوتر بس.",
+        "phonetic": "دانكي! بيتي زاجن زي...",
+        "note": "أمل العميل في حل بسيط."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Jonas)",
+        "nl": "Lassen Sie uns kurz Ihre Daten abgleichen. Endet Ihre Mobilfunknummer auf 7418?",
+        "eg": "خلينا نطابق بياناتك بسرعة. هل رقم موبايلك بينتهي بـ 7418؟",
+        "phonetic": "لاسن زي أونس كورتس...",
+        "note": "حماية الخصوصية بقراءة آخر 4 أرقام فقط."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Mina)",
+        "nl": "Ja, genau, das stimmt.",
+        "eg": "أيوه، بالضبط، صح.",
+        "phonetic": "يا، جيناو...",
+        "note": "تأكيد سريع."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Jonas)",
+        "nl": "Danke. Ich sehe in Ihrem Viertel leider eine gemeldete Großstörung. Unsere Techniker arbeiten bereits daran.",
+        "eg": "شكراً. للأسف شايف عطل عام مُبلّغ عنه في منطقتك، والفنيين شغالين عليه فعلاً.",
+        "phonetic": "دانكي. إيش زيهي...",
+        "note": "die Großstörung = عطل كبير/عام."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Mina)",
+        "nl": "Oh nein! Und was mache ich jetzt mit meiner Präsentation? Ich kann doch nicht ohne Internet arbeiten!",
+        "eg": "يا خبر! وأعمل إيه دلوقتي في البرزنتيشن؟ مش هعرف أشتغل من غير نت!",
+        "phonetic": "أوه ناين!...",
+        "note": "ذروة التوتر في المكالمة."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Jonas)",
+        "nl": "Lassen Sie uns das praktisch lösen: Ich buche Ihnen jetzt sofort kostenlos 50 GB mobiles Datenvolumen auf Ihr Handy.",
+        "eg": "خلينا نحلها عملي: هضيفلك حالاً 50 جيجا باقة موبايل مجانية على خطك.",
+        "phonetic": "لاسن زي أونس داس براكتيش...",
+        "note": "البديل العملي هو مفتاح الـ De-escalation."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Mina)",
+        "nl": "Moment, echt jetzt? Dann kann ich meinen Laptop per Hotspot verbinden!",
+        "eg": "لحظة، بجد؟ كده أقدر أوصل اللابتوب هوت سبوت!",
+        "phonetic": "مومنت، إشت يتست؟...",
+        "note": "تحول كامل من الغضب للراحة!"
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Jonas)",
+        "nl": "Ganz genau! Das Paket ist in zwei Minuten aktiv und ich habe Ihnen auch eine Gutschrift für die Störung vorgemerkt.",
+        "eg": "بالظبط! الباقة هتتفعل خلال دقيقتين وكمان سجلتلك تعويض عن العطل.",
+        "phonetic": "جانتس جيناو...",
+        "note": "die Gutschrift = تعويض/خصم على الفاتورة."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Mina)",
+        "nl": "Muss ich wegen der Gutschrift später noch einmal hinterhertelefonieren?",
+        "eg": "لازم أرجع أتصل تاني أتابع التعويض بعدين؟",
+        "phonetic": "موس إيش فيجن...",
+        "note": "hinterhertelefonieren = تتصل تتابع الموضوع بنفسك."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Jonas)",
+        "nl": "Nein, überhaupt nicht. Der Betrag wird automatisch mit Ihrer nächsten Rechnung verrechnet.",
+        "eg": "لأ خالص، المبلغ هيتخصم أوتوماتيك من الفاتورة الجاية.",
+        "phonetic": "ناين، أوبر هاوبت نيشت...",
+        "note": "verrechnen = يتم خصمه/تسويته في الفاتورة."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Mina)",
+        "nl": "Das ist wirklich spitze. Und falls es morgen früh noch nicht läuft?",
+        "eg": "ده فعلاً ممتاز. ولو لسه مشتغلش بكرة الصبح؟",
+        "phonetic": "داس إيست فيركليش شبيتسه...",
+        "note": "تغطية السيناريو الاحتياطي."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Jonas)",
+        "nl": "Sollte die Verbindung morgen früh noch immer unterbrochen sein, schicken wir kostenlos einen Techniker zu Ihnen nach Hause.",
+        "eg": "لو الاتصال لسه مقطوع بكرة الصبح، هنبعت فني مجاني لحد بيتك.",
+        "phonetic": "زولتي دي فيربيندونج...",
+        "note": "خطوة تالية واضحة ومشروطة."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Mina)",
+        "nl": "Vielen, vielen Dank Jonas! Du hast mir echt den Tag gerettet.",
+        "eg": "ألف ألف شكر يا يوناس! أنقذت يومي فعلاً.",
+        "phonetic": "فيلن دانك يوناس...",
+        "note": "den Tag retten = أنقذت يومي."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Jonas)",
+        "nl": "Sehr gerne! Ich schicke Ihnen jetzt noch die SMS-Bestätigung und wünsche viel Erfolg bei der Präsentation.",
+        "eg": "تحت أمرك! هبعتلك تأكيد SMS دلوقتي وبالتوفيق في البرزنتيشن.",
+        "phonetic": "زير جيرنه...",
+        "note": "خاتمة راقية ومشجعة."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Mina)",
+        "nl": "Danke! Schönen Tag noch!",
+        "eg": "شكراً! يومك سعيد!",
+        "phonetic": "دانكي! شونن تاج نوخ...",
+        "note": "نهاية ممتازة."
+      }
+    ],
+    "vocab": [
+      {
+        "word": "die Störungshotline",
+        "article": "die",
+        "eg": "خط الأعطال",
+        "phonetic": "دي شتورونجس هوتلاين",
+        "ex": "Willkommen bei der Störungshotline."
+      },
+      {
+        "word": "die Großstörung",
+        "article": "die",
+        "eg": "عطل عام في المنطقة",
+        "phonetic": "دي جروس شتورونج",
+        "ex": "Es liegt eine Großstörung vor."
+      },
+      {
+        "word": "das Datenvolumen",
+        "article": "das",
+        "eg": "باقة البيانات",
+        "phonetic": "داس داتن فولومن",
+        "ex": "50 GB kostenloses Datenvolumen."
+      },
+      {
+        "word": "die Gutschrift",
+        "article": "die",
+        "eg": "تعويض على الفاتورة",
+        "phonetic": "دي جوت شريفت",
+        "ex": "Eine automatische Gutschrift."
+      },
+      {
+        "word": "verrechnen",
+        "article": "",
+        "eg": "يخصم / يصفّي حساب",
+        "phonetic": "فير رشنن",
+        "ex": "Wird mit der nächsten Rechnung verrechnet."
+      },
+      {
+        "word": "hinterhertelefonieren",
+        "article": "",
+        "eg": "يتابع بالتليفون",
+        "phonetic": "هينتر هير تيلي فونيرن",
+        "ex": "Sie müssen nicht hinterhertelefonieren."
+      },
+      {
+        "word": "unterbrochen",
+        "article": "",
+        "eg": "مقطوع",
+        "phonetic": "أونتر بروخن",
+        "ex": "Die Verbindung ist unterbrochen."
+      },
+      {
+        "word": "der Techniker",
+        "article": "der",
+        "eg": "فني الصيانة",
+        "phonetic": "دير تيشنيكر",
+        "ex": "Wir schicken einen Techniker."
+      },
+      {
+        "word": "der Hotspot",
+        "article": "der",
+        "eg": "نقطة اتصال موبايل",
+        "phonetic": "دير هوت سبوت",
+        "ex": "Laptop per Hotspot verbinden."
+      },
+      {
+        "word": "den Tag retten",
+        "article": "",
+        "eg": "ينقذ اليوم",
+        "phonetic": "دين تاج ريتن",
+        "ex": "Sie haben mir den Tag gerettet."
+      }
+    ],
+    "quiz": [
+      {
+        "category": "🎭 تحويل الغضب لرضا",
+        "qNl": "Was änderte Minas Stimmung in der Mitte des Gesprächs von gestresst zu dankbar?",
+        "q": "إيه اللي حوّل نبرة مينا من توتر لامتنان في نص المكالمة؟",
+        "qEg": "إيه اللي حوّل نبرة مينا من توتر لامتنان في نص المكالمة؟",
+        "options": [
+          "Das WLAN war in zwei Minuten wieder an",
+          "Jonas aktivierte kostenlos 50 GB mobiles Datenvolumen für einen Hotspot",
+          "Jonas sagte, er solle in ein Café gehen",
+          "Jonas legte auf"
+        ],
+        "optionsEg": [
+          "الواي فاي رجع في دقيقتين",
+          "يوناس فعّل 50 جيجا مجانية للهوت سبوت",
+          "قاله روح كافيه",
+          "قفل الخط"
+        ],
+        "correct": 1,
+        "explainNl": "Starke De-escalation: Wenn die Ursache extern liegt, bietet man sofort eine praktische Notlösung.",
+        "explain": "بديل عملي أنقذ برزنتيشن العميل."
+      },
+      {
+        "category": "🧠 استنتاج منطقي",
+        "qNl": "Warum las Jonas nur die letzten vier Ziffern der Mobilfunknummer vor?",
+        "q": "ليه يوناس قرا آخر 4 أرقام بس؟",
+        "qEg": "ليه يوناس قرا آخر 4 أرقام بس؟",
+        "options": [
+          "Er vergaß den Rest",
+          "Zum Abgleich bei gleichzeitigem Schutz der Privatsphäre",
+          "Das System zeigt nur vier Ziffern",
+          "Er hatte keine Zeit"
+        ],
+        "optionsEg": [
+          "نسي الباقي",
+          "للتحقق مع حماية الخصوصية",
+          "السيستم بيعرض 4 بس",
+          "مستعجل"
+        ],
+        "correct": 1,
+        "explainNl": "Teilweises Vorlesen schützt personenbezogene Daten bei der Verifizierung.",
+        "explain": "التزام واضح بالخصوصية (DSGVO)."
+      },
+      {
+        "category": "🔍 سياسة التعويض",
+        "qNl": "Wie erhält Mina die Gutschrift für die Störung?",
+        "q": "إزاي مينا هيستلم التعويض؟",
+        "qEg": "إزاي مينا هيستلم التعويض؟",
+        "options": [
+          "Bar in der Filiale",
+          "Über eine Klage",
+          "Automatisch mit der nächsten Rechnung verrechnet",
+          "Gar nicht"
+        ],
+        "optionsEg": [
+          "كاش من الفرع",
+          "بقضية",
+          "بيتخصم أوتوماتيك من الفاتورة الجاية",
+          "مفيش تعويض"
+        ],
+        "correct": 2,
+        "explainNl": "Jonas bestätigte, dass die Gutschrift automatisch auf der nächsten Rechnung verrechnet wird.",
+        "explain": "توفير جهد المتابعة على العميل."
+      },
+      {
+        "category": "🎯 الخطوة الاحتياطية",
+        "qNl": "Wann schickt das Unternehmen kostenlos einen Techniker nach Hause?",
+        "q": "إمتى الشركة هتبعت فني مجاني؟",
+        "qEg": "إمتى الشركة هتبعت فني مجاني؟",
+        "options": [
+          "Wenn die Verbindung morgen früh noch immer unterbrochen ist",
+          "Wenn Mina umzieht",
+          "Sofort in einer Sekunde",
+          "Nach einem Monat"
+        ],
+        "optionsEg": [
+          "لو العطل فضل مستمر بكرة الصبح",
+          "لو مينا نقل بيته",
+          "في ثانية",
+          "بعد شهر"
+        ],
+        "correct": 0,
+        "explainNl": "Die Bedingung lautete: 'Sollte die Verbindung morgen früh noch immer unterbrochen sein'.",
+        "explain": "شرط زمني واضح للمتابعة."
+      },
+      {
+        "category": "⚖️ فهم التعبير",
+        "qNl": "Was bedeutet 'ergens / einer Sache hinterhertelefonieren'?",
+        "q": "معنى 'hinterhertelefonieren' إيه؟",
+        "qEg": "معنى 'hinterhertelefonieren' إيه؟",
+        "options": [
+          "Einfach auflegen",
+          "Selbst wiederholt anrufen, um etwas nachzuverfolgen",
+          "Falsch verbinden",
+          "Eine Mail löschen"
+        ],
+        "optionsEg": [
+          "تقفل السكة",
+          "تتصل تتابع وتستعجل الموضوع بنفسك",
+          "تحول غلط",
+          "تمسح إيميل"
+        ],
+        "correct": 1,
+        "explainNl": "'Hinterhertelefonieren' bedeutet, selbst aktiv nachzufassen, damit etwas erledigt wird.",
+        "explain": "تعبير يومي مهم جداً في بيئة العمل الألمانية."
+      }
+    ]
+  },
+  {
+    "id": "de-call-4",
+    "date": "2026-12-25",
+    "level": "B2",
+    "topic": "بنوك واحتيال وكروت (N26 / Sparkasse)",
+    "account": "N26 / Betrugsabteilung & Sicherheit",
+    "ticket": "N26-66201",
+    "mood": "خايف على فلوسه",
+    "emoji": "🏦",
+    "speakerA": "Agentin (Sophie)",
+    "speakerB": "Kunde (Thomas)",
+    "titleNl": "Verdächtige Kartenzahlungen nach Phishing-SMS",
+    "titleEg": "عمليات مشبوهة على الكارت بعد رسالة تصيّد (Phishing)",
+    "tip": "في مكالمات البنوك بألمانيا، أهم قاعدة أمان: عمرك ما تطلب PIN أو TAN، وطمّن العميل عشان يكمل الإجراءات بهدوء.",
+    "sentences": [
+      {
+        "speaker": "A",
+        "speakerName": "Agentin (Sophie)",
+        "nl": "N26 Sicherheitsabteilung, Sophie am Apparat. Sie rufen wegen verdächtiger Abbuchungen an?",
+        "eg": "قسم الأمان في N26، معاك صوفي. حضرتك بتتصل بخصوص سحوبات مشبوهة؟",
+        "phonetic": "إن زيكس أوند تسفانتسيش...",
+        "note": "die Abbuchung = خصم/سحب من الحساب."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Thomas)",
+        "nl": "Ja, bitte sperren Sie sofort meine Karte! Ich habe zwei Push-Nachrichten über 490 Euro aus Bukarest bekommen!",
+        "eg": "أيوه، اقفلي كارتى فوراً! جالي إشعارين بـ 490 يورو من بوخارست!",
+        "phonetic": "يا، بيتي شبيرن زي...",
+        "note": "sperren = يجمّد/يقفل كارت."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agentin (Sophie)",
+        "nl": "Ich habe Ihre Karte vorsorglich bereits vorläufig gesperrt. Durchatmen – wir kümmern uns jetzt Schritt für Schritt darum.",
+        "eg": "أنا فعلاً جمّدت الكارت مؤقتاً كإجراء احترازي. خد نفس — هنتعامل معاها خطوة خطوة.",
+        "phonetic": "إيش هابه إيره كارته...",
+        "note": "إجراء سريع + تهدئة فورية."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Thomas)",
+        "nl": "Puh, danke! Aber meine physische Karte liegt direkt hier in meiner Portemonnee – wie kann das passieren?",
+        "eg": "أوف شكراً! بس الكارت الحقيقي معايا في المحفظة — إزاي ده يحصل؟",
+        "phonetic": "بووه، دانكي...",
+        "note": "سؤال العميل المنطقي."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agentin (Sophie)",
+        "nl": "Haben Sie in den letzten Tagen vielleicht auf einen Link in einer SMS oder E-Mail geklickt?",
+        "eg": "هل دوست في الأيام اللي فاتت على لينك في SMS أو إيميل؟",
+        "phonetic": "هابن زي إن دين...",
+        "note": "تتبع سبب اختراق البيانات."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Thomas)",
+        "nl": "Oh Gott... vorgestern kam eine SMS wegen zwei Euro Zollgebühr für ein Paket und ich habe dort bezahlt.",
+        "eg": "يا إلهي... أول إمبارح جتلي SMS تطلب اتنين يورو جمارك لطرد ودفعت فيها.",
+        "phonetic": "أوه جوت... فور جيسترن...",
+        "note": "الـ Phishing SMS السبب الكلاسيكي."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agentin (Sophie)",
+        "nl": "Das erklärt alles, das war eine klassische Phishing-Masche. Sie müssen sich aber selbst keine Vorwürfe machen.",
+        "eg": "ده بيفسر كل حاجة، ده فخ تصيّد كلاسيكي. بس متلومش نفسك.",
+        "phonetic": "داس إركليرت آلس...",
+        "note": "إزالة شعور الذنب = ذكاء عاطفي ومهني."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Thomas)",
+        "nl": "Bekomme ich mein Geld denn zurück? 490 Euro ist eine Menge Geld für mich.",
+        "eg": "طب فلوسي هترجعلي؟ 490 يورو مبلغ كبير جداً بالنسبة لي.",
+        "phonetic": "بيكومي إيش ماين...",
+        "note": "قلق العميل المالي."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agentin (Sophie)",
+        "nl": "Bei nachweisbarem Betrug und rechtzeitiger Meldung haben Sie grundsätzlich Anspruch auf Erstattung.",
+        "eg": "في حالة الاحتيال المثبت والإبلاغ في الوقت المناسب، لحضرتك مبدئياً حق التعويض.",
+        "phonetic": "باي ناخ فايزبارم...",
+        "note": "شرطين واضحين للتعويض."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Thomas)",
+        "nl": "Soll ich Ihnen kurz meine PIN nennen, damit Sie mein Konto schneller prüfen können?",
+        "eg": "أقولك الـ PIN بتاعي بسرعة عشان تراجعي الحساب أسرع؟",
+        "phonetic": "زول إيش إينن...",
+        "note": "سؤال اختبار Compliance كلاسيكي."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agentin (Sophie)",
+        "nl": "Nein, auf keinen Fall! Ein Bankmitarbeiter wird Sie niemals nach Ihrer PIN oder einem TAN-Code fragen.",
+        "eg": "لأ، إطلاقاً! مفيش موظف بنك عمره ما هيطلب منك PIN أو كود TAN.",
+        "phonetic": "ناين، أوف كاينن فال...",
+        "note": "أهم قاعدة أمان في خدمة عملاء البنوك."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Thomas)",
+        "nl": "Gut zu wissen. Was muss ich jetzt als Nächstes tun?",
+        "eg": "كويس إني عرفت. إيه الخطوة الجاية المطلوبة مني؟",
+        "phonetic": "جوت تسو فيسن...",
+        "note": "العميل جاهز للتعاون."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agentin (Sophie)",
+        "nl": "Bitte erstatten Sie online Anzeige bei der Polizei und laden Sie das Aktenzeichen in Ihrer Banking-App hoch.",
+        "eg": "من فضلك اعمل محضر أونلاين في الشرطة وارفع رقم المحضر في تطبيق البنك.",
+        "phonetic": "بيتي إرشتاتن زي...",
+        "note": "das Aktenzeichen = رقم المحضر الرسمي."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Thomas)",
+        "nl": "Okay, das mache ich heute Abend direkt. Und bekomme ich eine neue Karte?",
+        "eg": "تمام، هعمل ده النهاردة بالليل فوراً. وهيجيلي كارت جديد؟",
+        "phonetic": "أوكي، داس ماخي...",
+        "note": "استفسار عن البديل."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agentin (Sophie)",
+        "nl": "Ja, die neue Karte ist bereits beauftragt und kommt innerhalb von fünf Werktagen per Post.",
+        "eg": "أيوه، طلبت الكارت الجديد فعلاً وهيوصل في البريد خلال 5 أيام عمل.",
+        "phonetic": "يا، دي نويه كارته...",
+        "note": "إطار زمني واضح."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Thomas)",
+        "nl": "Perfekt, jetzt fühle ich mich wieder deutlich sicherer. Danke, Sophie!",
+        "eg": "ممتاز، دلوقتي حاسس إني بأمان أكتر بكتير. شكراً يا صوفي!",
+        "phonetic": "بيرفكت...",
+        "note": "نجاح التهدئة والأمان."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agentin (Sophie)",
+        "nl": "Sehr gern. Achten Sie künftig darauf, niemals auf Zahlungslinks per SMS zu reagieren.",
+        "eg": "تحت أمرك. خد بالك بعد كده إنك عمرك ما تدوس على روابط دفع في SMS.",
+        "phonetic": "زير جيرن...",
+        "note": "نصيحة وقائية ختامية."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Thomas)",
+        "nl": "Versprochen, das passiert mir nie wieder. Schönen Abend!",
+        "eg": "وعد، ده مش هيحصل تاني أبداً. مساء الخير!",
+        "phonetic": "فيرشبروخن...",
+        "note": "إنهاء ودي."
+      }
+    ],
+    "vocab": [
+      {
+        "word": "die Abbuchung",
+        "article": "die",
+        "eg": "خصم / سحب من الحساب",
+        "phonetic": "دي أب بوخونج",
+        "ex": "Verdächtige Abbuchungen melden."
+      },
+      {
+        "word": "sperren",
+        "article": "",
+        "eg": "يجمّد / يقفل كارت",
+        "phonetic": "شبيرن",
+        "ex": "Bitte sperren Sie meine Karte sofort."
+      },
+      {
+        "word": "vorsorglich",
+        "article": "",
+        "eg": "كإجراء احترازي",
+        "phonetic": "فور زورجليش",
+        "ex": "Ich habe die Karte vorsorglich gesperrt."
+      },
+      {
+        "word": "die Phishing-Masche",
+        "article": "die",
+        "eg": "حيلة تصيّد إلكتروني",
+        "phonetic": "دي فيشينج ماشه",
+        "ex": "Das war eine klassische Phishing-Masche."
+      },
+      {
+        "word": "der Vorwurf",
+        "article": "der",
+        "eg": "اللوم",
+        "phonetic": "دير فور فورف",
+        "ex": "Machen Sie sich keine Vorwürfe."
+      },
+      {
+        "word": "die Erstattung",
+        "article": "die",
+        "eg": "الاسترداد / التعويض",
+        "phonetic": "دي إرشتاتونج",
+        "ex": "Anspruch auf Erstattung."
+      },
+      {
+        "word": "die Anzeige",
+        "article": "die",
+        "eg": "محضر شرطة",
+        "phonetic": "دي آن تسايجه",
+        "ex": "Online Anzeige bei der Polizei erstatten."
+      },
+      {
+        "word": "das Aktenzeichen",
+        "article": "das",
+        "eg": "رقم المحضر / الملف",
+        "phonetic": "داس أكتن تسايشن",
+        "ex": "Laden Sie das Aktenzeichen hoch."
+      },
+      {
+        "word": "rechtzeitig",
+        "article": "",
+        "eg": "في الوقت المناسب",
+        "phonetic": "رشت تسايتيش",
+        "ex": "Rechtzeitige Meldung ist wichtig."
+      },
+      {
+        "word": "künftig",
+        "article": "",
+        "eg": "مستقبلاً / بعد كده",
+        "phonetic": "كونفتيش",
+        "ex": "Achten Sie künftig auf SMS-Links."
+      }
+    ],
+    "quiz": [
+      {
+        "category": "🔍 كشف سبب الاختراق",
+        "qNl": "Wie gelangten Betrüger an Thomas' Kartendaten, obwohl die Karte in seinem Portemonnee lag?",
+        "q": "إزاي بيانات الكارت اتسرقت رغم إنه لسه في محفظته؟",
+        "qEg": "إزاي بيانات الكارت اتسرقت رغم إنه لسه في محفظته؟",
+        "options": [
+          "Die Bank hat ihn bestohlen",
+          "Er klickte auf einen Phishing-Link in einer SMS über 2 Euro Zollgebühr",
+          "Ein Freund nahm die Karte",
+          "Er zahlte bar im Supermarkt"
+        ],
+        "optionsEg": [
+          "البنك سرقه",
+          "داس على رابط تصيّد في SMS بتطلب 2 يورو جمارك",
+          "صاحبه خد الكارت",
+          "دفع كاش"
+        ],
+        "correct": 1,
+        "explainNl": "Thomas gab zu, vorgestern auf einen SMS-Link für 2 Euro Zollgebühr geklickt zu haben.",
+        "explain": "تصيّد SMS هو السبب."
+      },
+      {
+        "category": "🛡️ قاعدة أمان",
+        "qNl": "Warum lehnte Sophie die PIN von Thomas strikt ab?",
+        "q": "ليه صوفي رفضت تاخد الـ PIN؟",
+        "qEg": "ليه صوفي رفضت تاخد الـ PIN؟",
+        "options": [
+          "Weil sie die PIN schon kennt",
+          "Weil Bankmitarbeiter aus Sicherheitsgründen niemals nach PIN oder TAN fragen",
+          "Weil das System offline war",
+          "Weil die Karte abgelaufen war"
+        ],
+        "optionsEg": [
+          "عارفاها أصلاً",
+          "قواعد أمان صارمة: البنك عمره ما يطلب PIN أو TAN",
+          "السيستم واقع",
+          "الكارت خلص"
+        ],
+        "correct": 1,
+        "explainNl": "Niemals PIN, Passwort oder TAN abfragen — oberste Compliance-Regel.",
+        "explain": "أهم قاعدة امتثال بنكي."
+      },
+      {
+        "category": "🧠 استنتاج شرطي",
+        "qNl": "Wann hat Thomas grundsätzlich Anspruch auf Erstattung?",
+        "q": "إمتى توماس مبدئياً يستحق التعويض؟",
+        "qEg": "إمتى توماس مبدئياً يستحق التعويض؟",
+        "options": [
+          "Bei nachweisbarem Betrug und rechtzeitiger Meldung",
+          "Nur wenn er extra Gebühren zahlt",
+          "Nur ohne Polizeianzeige",
+          "Nur unter 50 Euro"
+        ],
+        "optionsEg": [
+          "في حالة احتيال مثبت وإبلاغ في الوقت المناسب",
+          "لو دفع رسوم زيادة",
+          "لو معملش محضر",
+          "أقل من 50 يورو بس"
+        ],
+        "correct": 0,
+        "explainNl": "Sophie nannte zwei Bedingungen: nachweisbarer Betrug und rechtzeitige Meldung.",
+        "explain": "الشرطين دول أساس التعويض."
+      },
+      {
+        "category": "🎯 الخطوة المطلوبة",
+        "qNl": "Was soll Thomas nach dem Gespräch tun?",
+        "q": "إيه الخطوة المطلوبة من توماس؟",
+        "qEg": "إيه الخطوة المطلوبة من توماس؟",
+        "options": [
+          "Das Konto offen lassen",
+          "Online Anzeige erstatten und das Aktenzeichen in der App hochladen",
+          "Sofort nach Bukarest reisen",
+          "Die alte Karte weiter nutzen"
+        ],
+        "optionsEg": [
+          "يسيب الحساب مفتوح",
+          "يعمل محضر أونلاين ويرفع رقمه في التطبيق",
+          "يسافر بوخارست",
+          "يستخدم الكارت القديم"
+        ],
+        "correct": 1,
+        "explainNl": "Mit dem Aktenzeichen der Polizei wird das Schadensdossier offiziell bearbeitet.",
+        "explain": "رفع رقم المحضر بيسرّع التحقيق."
+      },
+      {
+        "category": "🎭 تحليل النبرة",
+        "qNl": "Was bezweckte Sophie mit 'Sie müssen sich keine Vorwürfe machen'?",
+        "q": "هدف صوفي من 'متلومش نفسك' كان إيه؟",
+        "qEg": "هدف صوفي من 'متلومش نفسك' كان إيه؟",
+        "options": [
+          "Den Kunden zu beschuldigen",
+          "Scham abzubauen, damit der Kunde ruhig alle Sicherheitsschritte mitmacht",
+          "Die Erstattung abzulehnen",
+          "Das Gespräch abzukürzen"
+        ],
+        "optionsEg": [
+          "لوم العميل",
+          "تهدئة العميل وإزالة شعور الذنب عشان يكمل الخطوات",
+          "رفض التعويض",
+          "اختصار المكالمة"
+        ],
+        "correct": 1,
+        "explainNl": "Empathie bei Betrugsopfern hält das Gespräch konstruktiv und vertrauensvoll.",
+        "explain": "مهارة تعاطف احترافية جداً."
+      }
+    ]
+  },
+  {
+    "id": "de-call-5",
+    "date": "2026-12-25",
+    "level": "C1",
+    "topic": "طيران وقطارات وتعويضات (Lufthansa / DB)",
+    "account": "Lufthansa / Umbuchung & EU261",
+    "ticket": "LH-19480",
+    "mood": "غاضب وبيطالب بحقوقه",
+    "emoji": "✈️",
+    "speakerA": "Agent (Stefan)",
+    "speakerB": "Kundin (Anouk)",
+    "titleNl": "Flugannullierung nach Barcelona – Umbuchung & EU261",
+    "titleEg": "إلغاء رحلة برشلونة – إعادة حجز وحقوق تعويض EU261",
+    "tip": "في مستوى C1 مع العملاء الغاضبين، فرّق بين حدود صلاحيتك (nicht vorgreifen) وبين حقوق العميل القانونية بشفافية تامة.",
+    "sentences": [
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Stefan)",
+        "nl": "Lufthansa Service Center, Stefan am Apparat. Wie kann ich Ihnen heute behilflich sein?",
+        "eg": "مركز خدمة لوفتهانزا، معاك شتيفان. أقدر أساعد حضرتك إزاي النهاردة؟",
+        "phonetic": "لوفتهانزا زيرفيس سنتر...",
+        "note": "behilflich sein = صيغة C1 رسمية راقية."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kundin (Anouk)",
+        "nl": "Guten Tag! Mein Morgenflug nach Barcelona wurde gerade gestrichen. Ich habe heute Nachmittag ein entscheidendes Kundentermin!",
+        "eg": "مساء الخير! رحلتي الصبح لبرشلونة اتلغت حالاً. عندي ميتنج حاسم مع عميل العصر!",
+        "phonetic": "جوتن تاج! ماين مورجن فلوج...",
+        "note": "gestrichen = ملغى."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Stefan)",
+        "nl": "Es tut mir außerordentlich leid für diese Unannehmlichkeit, Frau Anouk. Lassen Sie uns umgehend die schnellste Alternative finden.",
+        "eg": "بعتذر بشدة عن الإزعاج ده يا مدام أنوك. خلينا نلاقي أسرع بديل فوراً.",
+        "phonetic": "إس توت مير أوسر أوردنتليش...",
+        "note": "لغة C1 أنيقة: umgehend = فوراً."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kundin (Anouk)",
+        "nl": "Hoffentlich! Gibt es noch eine Direktverbindung ab Frankfurt?",
+        "eg": "يا ريت! في رحلة مباشرة تانية من فرانكفورت؟",
+        "phonetic": "هوفنتليش! جيبت إس...",
+        "note": "توقع العميل رحلة مباشرة."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Stefan)",
+        "nl": "Der nächste Direktflug ist leider erst am Abend. Ich könnte Sie aber über München umbuchen, sodass Sie um 14:15 Uhr landen.",
+        "eg": "للأسف الرحلة المباشرة الجاية بالليل بس. بس أقدر أحجزلك ترانزيت ميونخ وتوصلي 2:15 الضهر.",
+        "phonetic": "دير نيخستي ديريكت فلوج...",
+        "note": "حل استباقي بيحافظ على ميعاد العميلة."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kundin (Anouk)",
+        "nl": "Wie knapp ist denn die Umsteigezeit in München? Ich reise nämlich mit Aufgabegepäck.",
+        "eg": "الترانزيت في ميونخ ضيق قد إيه؟ أصل معايا شنطة شحن.",
+        "phonetic": "في كناب إيست دين...",
+        "note": "das Aufgabegepäck = شنطة الشحن."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Stefan)",
+        "nl": "Sie haben 45 Minuten. Das ist zwar machbar, aber ehrlich gesagt etwas knapp – packen Sie Laptop und das Nötigste besser ins Handgepäck.",
+        "eg": "عندك 45 دقيقة. ممكنة طبعاً، بس بصراحة ضيقة شوية — الأفضل تحطي اللابتوب وأهم حاجاتك في شنطة اليد.",
+        "phonetic": "زي هابن 45 مينوتن...",
+        "note": "شفافية احترافية بتمنع أزمة ضياع شنطة."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kundin (Anouk)",
+        "nl": "Guter Punkt! Und was passiert, falls ich den Anschluss in München doch verpasse?",
+        "eg": "نقطة حلوة! وإيه اللي يحصل لو فاتني الترانزيت في ميونخ؟",
+        "phonetic": "جوتر بونكت!...",
+        "note": "سؤال حماية الحجز."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Stefan)",
+        "nl": "Da beide Strecken auf einem einzigen Ticket gebucht sind, sind Sie vollständig geschützt und werden automatisch auf den nächsten Flug umgebucht.",
+        "eg": "بما إن المسارين على تذكرة واحدة، حضرتك محمية بالكامل وهيتحجزلك تلقائياً على الرحلة اللي بعدها.",
+        "phonetic": "دا بايدي شتركن...",
+        "note": "حماية التذكرة الواحدة."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kundin (Anouk)",
+        "nl": "Okay, buchen Sie das bitte ein. Aber jetzt zur Entschädigung: Stehen mir 250 Euro nach EU261 zu?",
+        "eg": "تمام احجزلي دي. بس بالنسبة للتعويض: أستحق 250 يورو حسب قانون EU261؟",
+        "phonetic": "أوكي، بوخن زي...",
+        "note": "die Entschädigung = التعويض القانوني."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Stefan)",
+        "nl": "Da die Annullierung wegen eines technischen Defekts erfolgte, handelt es sich in der Regel nicht um außergewöhnliche Umstände.",
+        "eg": "بما إن الإلغاء بسبب عطل فني، فده عادةً مش بيعتبر 'ظروف استثنائية' (قوة قاهرة).",
+        "phonetic": "دا دي أنوليرونج...",
+        "note": "außergewöhnliche Umstände = قوة قاهرة."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kundin (Anouk)",
+        "nl": "Also bekomme ich die 250 Euro sicher, ja?",
+        "eg": "يعني هاخد الـ 250 يورو أكيد، صح؟",
+        "phonetic": "ألزو بيكومي إيش...",
+        "note": "العميلة بتضغط عشان وعد قاطع."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Stefan)",
+        "nl": "Ich möchte der Prüfung durch unsere Claim-Abteilung nicht vorgreifen, aber Ihre Chancen stehen laut Verordnung grundsätzlich gut.",
+        "eg": "مش حابب أستبق قرار قسم المطالبات، بس فرصك مبدئياً كويسة حسب اللائحة.",
+        "phonetic": "إيش موشتي دير بروفونج...",
+        "note": "جملة C1 ذهبية: einer Prüfung nicht vorgreifen."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kundin (Anouk)",
+        "nl": "Verstehe. Das schätze ich tatsächlich mehr als leere Versprechungen.",
+        "eg": "فاهمة. بصراحة بقدّر صراحتك دي أكتر من الوعود الفاضية.",
+        "phonetic": "فيرشتيهي. داس شيتسي إيش...",
+        "note": "الشفافية بتكسب احترام العميل."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Stefan)",
+        "nl": "Vielen Dank für Ihr Verständnis. Ich habe Sie soeben fest umgebucht und den Claim-Link gleich mitgesendet.",
+        "eg": "شكراً على تفهم حضرتك. ثبّت الحجز الجديد وبعتلك رابط المطالبة معاه.",
+        "phonetic": "فيلن دانك فور إير...",
+        "note": "إجراء متكامل وموثّق بالإيميل."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kundin (Anouk)",
+        "nl": "Top! Den Laptop nehme ich direkt raus, bevor ich den Koffer abgebe.",
+        "eg": "ممتاز! هطلع اللابتوب حالاً قبل ما أسلم الشنطة.",
+        "phonetic": "توب! دين لابتوب...",
+        "note": "تنفيذ العميلة للنصيحة."
+      },
+      {
+        "speaker": "A",
+        "speakerName": "Agent (Stefan)",
+        "nl": "Perfekt. Ich wünsche Ihnen eine angenehme Reise und viel Erfolg beim Termin in Barcelona!",
+        "eg": "هايل. رحلة سعيدة وبالتوفيق في الميتنج ببرشلونة!",
+        "phonetic": "بيرفكت...",
+        "note": "إنهاء دافئ ومحترف."
+      },
+      {
+        "speaker": "B",
+        "speakerName": "Kunde (Anouk)",
+        "nl": "Herzlichen Dank, Stefan! Auf Wiederhören.",
+        "eg": "ألف شكر يا شتيفان! مع السلامة.",
+        "phonetic": "هيرتسليشن دانك...",
+        "note": "auf Wiederhören = وداع المكالمات التليفونية."
+      }
+    ],
+    "vocab": [
+      {
+        "word": "gestrichen",
+        "article": "",
+        "eg": "ملغى (للرحلات)",
+        "phonetic": "جيشتريشن",
+        "ex": "Mein Flug wurde gestrichen."
+      },
+      {
+        "word": "die Unannehmlichkeit",
+        "article": "die",
+        "eg": "إزعاج / عدم ارتياح",
+        "phonetic": "دي أون أنيمليش كايت",
+        "ex": "Entschuldigen Sie die Unannehmlichkeit."
+      },
+      {
+        "word": "umgehend",
+        "article": "",
+        "eg": "فوراً (رسمي C1)",
+        "phonetic": "أوم جيهند",
+        "ex": "Wir suchen umgehend eine Alternative."
+      },
+      {
+        "word": "die Umsteigezeit",
+        "article": "die",
+        "eg": "وقت الترانزيت",
+        "phonetic": "دي أوم شتايجه تسايت",
+        "ex": "Eine knappe Umsteigezeit."
+      },
+      {
+        "word": "das Aufgabegepäck",
+        "article": "das",
+        "eg": "شنطة الشحن",
+        "phonetic": "داس أوف جابه جيبك",
+        "ex": "Reisen mit Aufgabegepäck."
+      },
+      {
+        "word": "der Anschluss",
+        "article": "der",
+        "eg": "رحلة الربط/الترانزيت",
+        "phonetic": "دير آن شلوس",
+        "ex": "Den Anschluss verpassen."
+      },
+      {
+        "word": "außergewöhnliche Umstände",
+        "article": "",
+        "eg": "ظروف استثنائية / قوة قاهرة",
+        "phonetic": "أوسر جيفونليشه أوم شتينده",
+        "ex": "Keine außergewöhnlichen Umstände."
+      },
+      {
+        "word": "vorgreifen",
+        "article": "",
+        "eg": "يستبق قرار جهة تانية",
+        "phonetic": "فور جرايفن",
+        "ex": "Der Prüfung nicht vorgreifen."
+      },
+      {
+        "word": "leere Versprechungen",
+        "article": "",
+        "eg": "وعود فارغة",
+        "phonetic": "ليري فيرشبريخونجن",
+        "ex": "Mehr wert als leere Versprechungen."
+      },
+      {
+        "word": "die Entschädigung",
+        "article": "die",
+        "eg": "التعويض القانوني",
+        "phonetic": "دي إنت شيديجونج",
+        "ex": "Anspruch auf Entschädigung."
+      }
+    ],
+    "quiz": [
+      {
+        "category": "⚖️ استنتاج قانوني",
+        "qNl": "Warum fällt ein technischer Defekt laut Stefan meist nicht unter 'außergewöhnliche Umstände'?",
+        "q": "ليه العطل الفني غالباً مبيعتبرش 'ظروف استثنائية'؟",
+        "qEg": "ليه العطل الفني غالباً مبيعتبرش 'ظروف استثنائية'؟",
+        "options": [
+          "Weil die Airline keine Techniker hat",
+          "Weil Wartung im Verantwortungsbereich der Airline liegt (im Gegensatz zu Sturm oder Krieg)",
+          "Weil Barcelona nah liegt",
+          "Weil das Ticket billig war"
+        ],
+        "optionsEg": [
+          "عشان مفيش فنيين",
+          "عشان الصيانة مسؤولية الشركة عكس العواصف أو الحروب",
+          "عشان برشلونة قريبة",
+          "عشان التذكرة رخيصة"
+        ],
+        "correct": 1,
+        "explainNl": "Nur externe Ereignisse außerhalb der Kontrolle gelten als außergewöhnliche Umstände nach EU261.",
+        "explain": "جوهر قانون EU261 للتعويضات."
+      },
+      {
+        "category": "🎭 دبلوماسية الكول سنتر",
+        "qNl": "Warum wollte Stefan die 250 Euro nicht zu 100% garantieren?",
+        "q": "ليه شتيفان رفض يضمن الـ 250 يورو بنسبة 100%؟",
+        "qEg": "ليه شتيفان رفض يضمن الـ 250 يورو بنسبة 100%؟",
+        "options": [
+          "Um die Kundin zu ärgern",
+          "Um der formellen Prüfung durch die Claim-Abteilung nicht vorzugreifen",
+          "Weil er die Frage nicht verstand",
+          "Weil Entschädigungen verboten sind"
+        ],
+        "optionsEg": [
+          "عشان يضايقها",
+          "عشان ميستبقش قرار قسم المطالبات",
+          "مفهمش السؤال",
+          "التعويض ممنوع"
+        ],
+        "correct": 1,
+        "explainNl": "Professionelle C1-Kompetenz: keine unbefugten Zusagen für eine andere Abteilung machen.",
+        "explain": "مهارة احترافية: nicht vorgreifen."
+      },
+      {
+        "category": "🧠 تحليل المخاطر",
+        "qNl": "Welche praktische Entscheidung traf Anouk nach Stefans Warnung über die knappe Umsteigezeit?",
+        "q": "إيه التصرف الذكي اللي عملته أنوك بعد تحذير الترانزيت الضيق؟",
+        "qEg": "إيه التصرف الذكي اللي عملته أنوك بعد تحذير الترانزيت الضيق؟",
+        "options": [
+          "Sie stornierte die ganze Reise",
+          "Sie nahm Laptop und das Nötigste ins Handgepäck",
+          "Sie verlangte First Class",
+          "Sie fuhr mit dem Bus"
+        ],
+        "optionsEg": [
+          "ألغت الرحلة",
+          "قررت تاخد اللابتوب وأهم حاجاتها في شنطة اليد",
+          "طلبت درجة أولى",
+          "سافرت أتوبيس"
+        ],
+        "correct": 1,
+        "explainNl": "Transparenz half der Kundin, bei einer Gepäckverzögerung arbeitsfähig zu bleiben.",
+        "explain": "الشفافية منعت أزمة أكبر."
+      },
+      {
+        "category": "🔍 فهم شروط الحجز",
+        "qNl": "Was schützt Anouk, falls sie ihren Anschluss in München verpasst?",
+        "q": "إيه اللي بيحمي أنوك لو فاتتها رحلة ميونخ؟",
+        "qEg": "إيه اللي بيحمي أنوك لو فاتتها رحلة ميونخ؟",
+        "options": [
+          "Sie muss ein neues Ticket kaufen",
+          "Beide Strecken stehen auf einem Ticket, also erfolgt automatische Umbuchung",
+          "Sie kennt den Piloten",
+          "Nichts schützt sie"
+        ],
+        "optionsEg": [
+          "تشتري تذكرة جديدة",
+          "المسارين على تذكرة واحدة فبتتحجز تلقائياً على التالية",
+          "تعرف الطيار",
+          "مفيش حماية"
+        ],
+        "correct": 1,
+        "explainNl": "Ein gemeinsames Ticket garantiert die Beförderungspflicht der Airline.",
+        "explain": "حماية التذكرة الواحدة."
+      },
+      {
+        "category": "🎯 قراءة ما بين السطور",
+        "qNl": "Was meint Anouk mit 'Das schätze ich mehr als leere Versprechungen'?",
+        "q": "معنى ردها 'بقدّر ده أكتر من الوعود الفاضية' إيه؟",
+        "qEg": "معنى ردها 'بقدّر ده أكتر من الوعود الفاضية' إيه؟",
+        "options": [
+          "Sie ist wütend über Stefans Ehrlichkeit",
+          "Sie respektiert Transparenz über Zuständigkeiten statt unrealistischer Zusagen",
+          "Sie reicht eine Beschwerde ein",
+          "Sie glaubt der E-Mail nicht"
+        ],
+        "optionsEg": [
+          "غاضبة من صراحته",
+          "احترمت شفافيته وتحديد صلاحياته",
+          "هتشتكي الإدارة",
+          "مش مصدقة الإيميل"
+        ],
+        "correct": 1,
+        "explainNl": "Ehrliches Erwartungsmanagement erzeugt mehr Vertrauen als falsche Garantien.",
+        "explain": "الثقة بتتبني بالصدق المهني."
+      }
+    ]
+  }
+]
